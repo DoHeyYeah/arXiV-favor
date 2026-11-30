@@ -303,11 +303,11 @@ layout: default
 |**2026-11-03**|**Comparative analysis of numerical methods for X-ray 3D reconstruction from sparse views**|Konstantinos K. Delibasis Team|[2611.05645](http://arxiv.org/abs/2611.05645)|null|
 |**2026-11-03**|**Visibility-Aware Reference Generation for Benchmarking Visual 3D Reconstruction in Vegetation-Rich Environments**|Cunjia Liu Team|[2611.05361](http://arxiv.org/abs/2611.05361)|null|
 |**2026-11-03**|**GSBR: Geometric Support Behavior Regularization for Online RL**|Sergey Levine Team|[2611.05295](http://arxiv.org/abs/2611.05295)|null|
-|**2026-11-03**|**Route Anything: A Study of Model and Policy Routing for General-Purpose AI Systems**|Yang You Team|[2611.05275](http://arxiv.org/abs/2611.05275)|null|
+|**2026-11-03**|**Route Anything: A Study of Model and Policy Routing for General-Purpose AI Systems**|Yang You Team|[2611.05275](http://arxiv.org/abs/2611.05275)|**[link](https://github.com/InfRec-Cardinal/route-anything)|
 |**2026-11-03**|**Should the Action Expert Train the VLM? Action-Token Supervision and Gradient Routing in Mixture-of-Transformer VLAs**|Marco Pavone Team|[2611.05249](http://arxiv.org/abs/2611.05249)|null|
 |**2026-11-03**|**Multi-Objective Generative Optimization via Expected Hypervolume Fine-Tuning**|Raul Astudillo Team|[2611.05207](http://arxiv.org/abs/2611.05207)|null|
-|**2026-11-03**|**Empirical Bayes Flow Matching for Continuous Cryo-EM Heterogeneity**|Dan Rosenbaum Team|[2611.05202](http://arxiv.org/abs/2611.05202)|null|
-|**2026-11-03**|**Asynchronous Robot Policies**|Danda Pani Paudel Team|[2611.05155](http://arxiv.org/abs/2611.05155)|null|
+|**2026-11-03**|**Empirical Bayes Flow Matching for Continuous Cryo-EM Heterogeneity**|Dan Rosenbaum Team|[2611.05202](http://arxiv.org/abs/2611.05202)|**[link](https://github.com/daiyral/Empirical-Bayes-Flow-Matching-for-Continuous-Cryo-EM-Heterogeneity)|
+|**2026-11-03**|**Asynchronous Robot Policies**|Danda Pani Paudel Team|[2611.05155](http://arxiv.org/abs/2611.05155)|**[link](https://github.com/teee000/ABPolicy-code)|
 |**2026-11-03**|**DexHOT: Learning Hand-Object Configuration Transfer for Dexterous Manipulation**|Hao Dong Team|[2611.05119](http://arxiv.org/abs/2611.05119)|null|
 |**2026-11-03**|**CRONOS: Benchmarking Non-Episodic Reinforcement Learning for Robotic Manipulation**|Tsung-Wei Ke Team|[2611.05080](http://arxiv.org/abs/2611.05080)|null|
 |**2026-11-03**|**Ablating Design Choices for Protein Ensemble Generators Across Structural Regimes**|Oliver Bent Team|[2611.05055](http://arxiv.org/abs/2611.05055)|null|
@@ -663,8 +663,8 @@ layout: default
 |**2026-10-07**|**Targeted Modality Dropout for Real-Robot Manipulation Robust to Intermittent Vision Loss**|Kanata Suzuki Team|[2610.09566](http://arxiv.org/abs/2610.09566)|null|
 |**2026-10-06**|**QF3: Fast Flow RL with Filtered Q-Gradients**|Angjoo Kanazawa Team|[2610.08789](http://arxiv.org/abs/2610.08789)|null|
 |**2026-10-06**|**PEARS: Physical-Prior-Guided Efficient Adaptation via Failure Reasoning and Diffusion Steering for Tactile Manipulation**|Jia Pan Team|[2610.08784](http://arxiv.org/abs/2610.08784)|null|
-|**2026-10-06**|**4D-HOF: Hand-Object Flow Matching for Feed-Forward 4D Interaction Reconstruction**|Cheng Zhang Team|[2610.08782](http://arxiv.org/abs/2610.08782)|null|
-|**2026-10-06**|**DepthWorld: 3D World Model for Robot Manipulation**|Vladimir Petrik Team|[2610.08780](http://arxiv.org/abs/2610.08780)|null|
+|**2026-10-06**|**4D-HOF: Hand-Object Flow Matching for Feed-Forward 4D Interaction Reconstruction**|Cheng Zhang Team|[2610.08782](http://arxiv.org/abs/2610.08782)|**[link](https://github.com/TAMU-Visual-AI/4D-HOF)|
+|**2026-10-06**|**DepthWorld: 3D World Model for Robot Manipulation**|Vladimir Petrik Team|[2610.08780](http://arxiv.org/abs/2610.08780)|**[link](https://github.com/Jai2500/depthworld)|
 |**2026-10-06**|**Denoising Hierarchical Representations: Joint Continuous Diffusion for Language Modeling**|Nikos Komodakis Team|[2610.08738](http://arxiv.org/abs/2610.08738)|null|
 |**2026-10-06**|**Co-Evolving Paths and Flows via Path-Flow Alignment**|Xiang Cheng Team|[2610.08717](http://arxiv.org/abs/2610.08717)|null|
 |**2026-10-06**|**Fast Non-Parametric Heteroscedastic Imitation Learning With Geometric Priors**|João Silvério Team|[2610.08650](http://arxiv.org/abs/2610.08650)|null|
@@ -1121,7 +1121,7 @@ layout: default
 |**2026-09-19**|**A Direct Rigid Transmission 2-DoF Wrist Extension for Tendon-Driven Hand**|Mohammad Abdullah Al Faruque Team|[2609.22681](http://arxiv.org/abs/2609.22681)|null|
 |**2026-09-22**|**AffordanceWAM: Affordance-Aware Joint World-Action Modeling for Robot Manipulation**|Yingcong Chen Team|[2609.22332](http://arxiv.org/abs/2609.22332)|**[link](https://github.com/Skywalker-yqz/AffordanceWAM)|
 |**2026-09-18**|**Visual Proactivity: Enhancing Human-Robot Collaboration Through Intent Communication**|Alberto Sanfeliu Team|[2609.21729](http://arxiv.org/abs/2609.21729)|null|
-|**2026-09-18**|**Skel-WAM: A Hand-Skeleton-Conditioned World Action Model for Human-to-Robot Manipulation Transfer**|Dahua Lin Team|[2609.21514](http://arxiv.org/abs/2609.21514)|null|
+|**2026-09-18**|**Skel-WAM: A Hand-Skeleton-Conditioned World Action Model for Human-to-Robot Manipulation Transfer**|Dahua Lin Team|[2609.21514](http://arxiv.org/abs/2609.21514)|**[link](https://github.com/HealorCai/Skel-WAM)|
 |**2026-09-18**|**AtomEgo: Exploring Ego-Robot Integration for Embodied Foundation Model Pretraining**|Jiayu Chen Team|[2609.21461](http://arxiv.org/abs/2609.21461)|null|
 |**2026-09-21**|**ME-Dex 1.0: Bringing Heterogeneous Tactile Sensing into World Action Modeling**|Yu Liu Team|[2609.21449](http://arxiv.org/abs/2609.21449)|null|
 |**2026-09-17**|**FunArt: Decoding Functional Structure and Articulation from Generative 3D Latents**|Kai O. Arras Team|[2609.20673](http://arxiv.org/abs/2609.20673)|null|

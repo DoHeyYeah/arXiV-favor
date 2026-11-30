@@ -228,7 +228,7 @@
 |**2026-11-09**|**One Trajectory, Two Requirements: Accuracy and Local Stability in Euler Sampling for Flow Matching Policies**|Mahindra Rautela Team|[2611.13311](http://arxiv.org/abs/2611.13311)|null|
 |**2026-11-09**|**Incorporating World Models in Decision Making for Next Best View Selection in Active Sensing**|Satyandra K. Gupta Team|[2611.13229](http://arxiv.org/abs/2611.13229)|null|
 |**2026-11-09**|**Latent Barrier Steering: Hierarchical Safety for Generative Planning**|Bruno Castro da Silva Team|[2611.13227](http://arxiv.org/abs/2611.13227)|null|
-|**2026-11-09**|**World In-Context Learning for Agentic Robot Manipulation**|Xiang Bai Team|[2611.12885](http://arxiv.org/abs/2611.12885)|null|
+|**2026-11-09**|**World In-Context Learning for Agentic Robot Manipulation**|Xiang Bai Team|[2611.12885](http://arxiv.org/abs/2611.12885)|**[link](https://github.com/ArcheOne-AI/RoboScript)|
 |**2026-11-09**|**Grasping the Future: Joint 3D Hand-Object Forecasting From Internet Videos**|Roozbeh Mottaghi Team|[2611.12879](http://arxiv.org/abs/2611.12879)|null|
 |**2026-11-09**|**Click3R: Interactive Stereo 3D Reconstruction with Sparse Correspondence Clicks**|Zezhou Cheng Team|[2611.12875](http://arxiv.org/abs/2611.12875)|null|
 |**2026-11-09**|**What kills $v$ -prediction? A Patch-wise PCA Perspective on Pixel-Space Flow Matching**|Yuan Yao Team|[2611.12852](http://arxiv.org/abs/2611.12852)|**[link](https://github.com/THUMAI-Lab/RiT)**|
@@ -586,14 +586,14 @@
 |**2026-10-14**|**OmniPoser: Flexible Human Motion Recovery in the Wild with Masked Flow Matching**|Tutian Tang Team|[2610.19857](http://arxiv.org/abs/2610.19857)|**[link](https://github.com/JamesBridgewater51/omniposer)|
 |**2026-10-14**|**VisibilitySplat: Ray-Traced Occlusion for Relighting with 3D Gaussian Splatting**|Oliver Staadt Team|[2610.19847](http://arxiv.org/abs/2610.19847)|null|
 |**2026-10-13**|**Dog-Breed Text-to-image Flow Matching from Pretraining to Fine-Tuning on 4 Consumer GPUs**|Liang Zheng Team|[2610.18870](http://arxiv.org/abs/2610.18870)|null|
-|**2026-10-13**|**PixelMoE: Scaling Pixel-Space Diffusion with LLM-Style Mixture-of-Experts**|Houqiang Li Team|[2610.18857](http://arxiv.org/abs/2610.18857)|null|
+|**2026-10-13**|**PixelMoE: Scaling Pixel-Space Diffusion with LLM-Style Mixture-of-Experts**|Houqiang Li Team|[2610.18857](http://arxiv.org/abs/2610.18857)|**[link](https://github.com/KlingAIResearch/PixelMoE)|
 |**2026-10-13**|**Interaction Latents as Actions for Contact-Rich Manipulation**|Shuicheng Yan Team|[2610.18855](http://arxiv.org/abs/2610.18855)|null|
 |**2026-10-13**|**Scaling Online Optimal Transport Minibatches for Flow Matching**|Sergey Levine Team|[2610.18838](http://arxiv.org/abs/2610.18838)|null|
 |**2026-10-13**|**RoboSimStudio: An Interactive Toolkit for Rapid Real2Sim of Robot Manipulation Tasks**|Ken Goldberg Team|[2610.18835](http://arxiv.org/abs/2610.18835)|null|
 |**2026-10-13**|**EgoMatrix: Physically Faithful Dexterous Robot Demonstrations from Egocentric Human Videos**|Yao Mu Team|[2610.18822](http://arxiv.org/abs/2610.18822)|null|
-|**2026-10-13**|**EqC: Equilibrium Energy Control for Introspective Lifelong Robot Learning**|Hang Zhao Team|[2610.18790](http://arxiv.org/abs/2610.18790)|null|
+|**2026-10-13**|**EqC: Equilibrium Energy Control for Introspective Lifelong Robot Learning**|Hang Zhao Team|[2610.18790](http://arxiv.org/abs/2610.18790)|**[link](https://github.com/hrh6666/EqC)|
 |**2026-10-13**|**Deterministic Prediction as Global Velocity: Flow Matching for Probabilistic Time-Series Forecast**|Li-Ping Liu Team|[2610.18621](http://arxiv.org/abs/2610.18621)|null|
-|**2026-10-13**|**WAVE-0: Bridging VLA Policies and WAMs with Lightweight Latent Future Prediction**|Zhipeng Zhang Team|[2610.18568](http://arxiv.org/abs/2610.18568)|null|
+|**2026-10-13**|**WAVE-0: Bridging VLA Policies and WAMs with Lightweight Latent Future Prediction**|Zhipeng Zhang Team|[2610.18568](http://arxiv.org/abs/2610.18568)|**[link](https://github.com/AutoLab-SAI-SJTU/WAVE-0)|
 |**2026-10-13**|**Euclidean Distance-Based Flow Matching**|Peter Ochs Team|[2610.18534](http://arxiv.org/abs/2610.18534)|null|
 |**2026-10-13**|**Institutionalizing Trust in Data Exchange: Trust-Anchor Model of the Data Credit Guarantee Organization and Its Simulation-Based Comparison**|Teruaki Hayashi Team|[2610.18400](http://arxiv.org/abs/2610.18400)|null|
 |**2026-10-13**|**DR-VLA: Learning Human-Like Quadruped Navigation from Egocentric Web Videos via Domain-Invariant Scene Representations**|Chao Li Team|[2610.18373](http://arxiv.org/abs/2610.18373)|null|
@@ -1038,7 +1038,7 @@
 |**2026-10-22**|**PiHand: Latent Hand-Object Interaction Priors for Physics-Based Policy Learning**|Gerard Pons-Moll Team|[2610.31299](http://arxiv.org/abs/2610.31299)|null|
 |**2026-10-23**|**Robot Motion Transition with a Human Motion Prior**|Sungjoon Choi Team|[2610.30817](http://arxiv.org/abs/2610.30817)|null|
 |**2026-10-21**|**Self-Distilling Future Video Representations for World Action Models**|Sihyun Yu Team|[2610.30320](http://arxiv.org/abs/2610.30320)|null|
-|**2026-10-21**|**DONIC: Generalist Dexterous Bimanual Tracking Control from Human Demonstrations**|Ziwei Liu Team|[2610.29997](http://arxiv.org/abs/2610.29997)|null|
+|**2026-10-21**|**DONIC: Generalist Dexterous Bimanual Tracking Control from Human Demonstrations**|Ziwei Liu Team|[2610.29997](http://arxiv.org/abs/2610.29997)|**[link](https://github.com/Ropedia/DONIC)|
 |**2026-10-21**|**PHD-Hand: A Printable Humanoid Dexterous Hand with Linkage-Driven 3-DOA Digits**|Cong Wang Team|[2610.29030](http://arxiv.org/abs/2610.29030)|null|
 |**2026-10-20**|**COWBOY: A Scalable Sim-to-Real Framework for Learning Contextual Whole-Body Manipulation**|Ruslan Salakhutdinov Team|[2610.28948](http://arxiv.org/abs/2610.28948)|null|
 |**2026-10-20**|**Joints, Camera, Action! Co-Generating 3D Motion and Video for Arbitrary Rigs**|Yuval Atzmon Team|[2610.28632](http://arxiv.org/abs/2610.28632)|null|
@@ -1047,11 +1047,11 @@
 |**2026-10-20**|**RoboJudge: Multimodal Language Models as Judges for Embodied Video Generation**|Yandong Wen Team|[2610.27782](http://arxiv.org/abs/2610.27782)|null|
 |**2026-10-19**|**Ropedia W0: Scaling Loco-Manipulation World Models across Embodiments with Human Experience**|Ziwei Liu Team|[2610.26855](http://arxiv.org/abs/2610.26855)|**[link](https://github.com/Ropedia/ropedia-w0)**|
 |**2026-10-21**|**Physical Words: A Vocabulary for Structuring Latent Reasoning in Robot Manipulation**|Yan Chang Team|[2610.26854](http://arxiv.org/abs/2610.26854)|null|
-|**2026-10-19**|**HandsOn: A Large-Scale Simulation Benchmark for Generalizable Dexterous Manipulation**|Ning Ding Team|[2610.26765](http://arxiv.org/abs/2610.26765)|null|
+|**2026-10-19**|**HandsOn: A Large-Scale Simulation Benchmark for Generalizable Dexterous Manipulation**|Ning Ding Team|[2610.26765](http://arxiv.org/abs/2610.26765)|**[link](https://github.com/TsinghuaC3I/HandsOn)|
 |**2026-10-19**|**ALIGN: Aligning Condition Estimation and Expression in Advantage-Conditioned Behavior Cloning**|Qian Zhu Team|[2610.26455](http://arxiv.org/abs/2610.26455)|null|
 |**2026-10-18**|**BiDex-100: A Comprehensive Benchmark for Bimanual Dexterous Manipulation Across 100+ Simulation Tasks**|Shengze Cai Team|[2610.25459](http://arxiv.org/abs/2610.25459)|null|
-|**2026-10-18**|**T(R,O) Grasp++: Cross-Embodiment Dexterous Grasping in Cluttered Environments at Scale**|Lin Shao Team|[2610.25410](http://arxiv.org/abs/2610.25410)|null|
-|**2026-10-16**|**ACTS: Learning Visuo-Tactile World Models from Human Physical Interaction**|Edward H. Adelson Team|[2610.24285](http://arxiv.org/abs/2610.24285)|null|
+|**2026-10-18**|**T(R,O) Grasp++: Cross-Embodiment Dexterous Grasping in Cluttered Environments at Scale**|Lin Shao Team|[2610.25410](http://arxiv.org/abs/2610.25410)|**[link](https://github.com/Barrybarry-Smith/TROGraspV2)|
+|**2026-10-16**|**ACTS: Learning Visuo-Tactile World Models from Human Physical Interaction**|Edward H. Adelson Team|[2610.24285](http://arxiv.org/abs/2610.24285)|**[link](https://github.com/acts-world-model/acts-world-model.github.io)|
 |**2026-10-16**|**No Eyes, No Problem: What Does Touch Contribute to Blind Baoding Ball Manipulation?**|Sethu Vijayakumar Team|[2610.23438](http://arxiv.org/abs/2610.23438)|null|
 |**2026-10-19**|**Has GPT-6-Astra Achieved Embodied Intelligence?**|Jing Zuo Team|[2610.22471](http://arxiv.org/abs/2610.22471)|null|
 |**2026-10-15**|**AVALON: Zero-Shot Indoor Navigation with Human-Seeded Topological Memory**|Shiyan Hu Team|[2610.21586](http://arxiv.org/abs/2610.21586)|null|
