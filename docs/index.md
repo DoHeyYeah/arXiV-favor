@@ -2,13 +2,33 @@
 layout: default
 ---
 
-## Updated on 2026.12.04
+## Updated on 2026.12.05
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## Manipulation
 
 | Publish Date | Title | Authors | arXiv | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-03**|**ControlEarth: Controllable Ultra-High-Resolution Image Generation for Earth Observation**|Junchi Yan Team|[2612.06315](http://arxiv.org/abs/2612.06315)|null|
+|**2026-12-03**|**DexNDF: Object-Aware Geometric Dexterous Hand Priors**|Tolga Birdal Team|[2612.06306](http://arxiv.org/abs/2612.06306)|null|
+|**2026-12-03**|**HeSIV: Heterogeneous System Identification from Videos**|Yizhou Zhao Team|[2612.06279](http://arxiv.org/abs/2612.06279)|null|
+|**2026-12-03**|**Scaling Laws for End-to-End LeVJEPA Pretraining: Compute- and Data-Efficient Representation Learning**|John Sous Team|[2612.06223](http://arxiv.org/abs/2612.06223)|null|
+|**2026-12-03**|**RealRecon: Learning 3D Reconstruction on Real-World Data**|Matthias Nießner Team|[2612.06201](http://arxiv.org/abs/2612.06201)|null|
+|**2026-12-03**|**Aligning Imagination to Action: Self-Imagination Post-Training for World Action Models**|Ziwei Wang Team|[2612.06153](http://arxiv.org/abs/2612.06153)|**[link](https://github.com/BofangJia/SIP)**|
+|**2026-12-03**|**S $^2$ Mem: From Sparse Cues to Decision-Relevant Memory in Vision-Language-Action Models**|Yixing Gao Team|[2612.06133](http://arxiv.org/abs/2612.06133)|null|
+|**2026-12-03**|**PlanSimArt: Image-Grounded Structural Planning with a Multimodal Large Language Model for Simulation-Ready Articulated Asset Generation**|Danda Pani Paudel Team|[2612.06124](http://arxiv.org/abs/2612.06124)|null|
+|**2026-12-03**|**SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning**|Weinan Zhang Team|[2612.06090](http://arxiv.org/abs/2612.06090)|null|
+|**2026-12-03**|**Flow-based Slice Sampling**|Björn Sprungk Team|[2612.06030](http://arxiv.org/abs/2612.06030)|null|
+|**2026-12-03**|**Fast-RUA: Post-Training a Real-Time Robot-Use Agent**|Jianyu Chen Team|[2612.06021](http://arxiv.org/abs/2612.06021)|null|
+|**2026-12-03**|**Reason the Scene, Reconstruct the Space, Render the Unseen: TinkerCube for Spatial Intelligence**|Liang Wang Team|[2612.06016](http://arxiv.org/abs/2612.06016)|null|
+|**2026-12-03**|**Towards Training Your Language Flow Model from Scratch**|Robin Rombach Team|[2612.06003](http://arxiv.org/abs/2612.06003)|null|
+|**2026-12-03**|**Next-WAM: Any-to-any World Action Model for Robotic Manipulation**|Xiangyu Yue Team|[2612.05971](http://arxiv.org/abs/2612.05971)|null|
+|**2026-12-03**|**HyFi-Flow: Dependency-Preserving Latent Generation for Hybrid Financial Data Synthesis**|Di Wang Team|[2612.05829](http://arxiv.org/abs/2612.05829)|null|
+|**2026-12-03**|**Flow Neural Processes: Efficient Probabilistic Inference via Amortized Probability Flows**|Dan Rosenbaum Team|[2612.05828](http://arxiv.org/abs/2612.05828)|null|
+|**2026-12-03**|**DexTacHIL-RL: Task-Constrained Human Intervention for Visuo-Tactile Dexterous Reinforcement Learning**|Koichi Hashimoto Team|[2612.05756](http://arxiv.org/abs/2612.05756)|null|
+|**2026-12-03**|**Flow-Matching-Based Wireless Video Transmission With Late-Information Integration**|Dong In Kim Team|[2612.05718](http://arxiv.org/abs/2612.05718)|null|
+|**2026-12-03**|**What Transfers to Action: Linking VLM Capabilities to VLA Performance**|Yu Zhang Team|[2612.05699](http://arxiv.org/abs/2612.05699)|null|
+|**2026-12-03**|**Long-Form Joint Speech and Gesture Synthesis from Text with Diffusion Forcing**|Gustav Eje Henter Team|[2612.05689](http://arxiv.org/abs/2612.05689)|null|
 |**2026-12-01**|**What if ...? Interventional Resimulation of Physical Interactions from Video**|Andrew F. Luo Team|[2612.02444](http://arxiv.org/abs/2612.02444)|**[link](https://github.com/kiddoray/UATU)**|
 |**2026-12-01**|**4DAnything: Generalizable Feed-Forward 4D Reconstruction In-The-Wild**|Shubham Tulsiani Team|[2612.02443](http://arxiv.org/abs/2612.02443)|**[link](https://github.com/nathalie000/4DAnything)**|
 |**2026-12-01**|**Supervise, Intervene, Improve: Interface Design for Human Oversight of Multiple Autonomous Robot Manipulators**|Gerhard Neumann Team|[2612.02316](http://arxiv.org/abs/2612.02316)|null|
@@ -983,6 +1003,18 @@ layout: default
 
 | Publish Date | Title | Authors | arXiv | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-03**|**DexNDF: Object-Aware Geometric Dexterous Hand Priors**|Tolga Birdal Team|[2612.06306](http://arxiv.org/abs/2612.06306)|null|
+|**2026-12-03**|**RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos**|Koki Nagano Team|[2612.06297](http://arxiv.org/abs/2612.06297)|null|
+|**2026-12-03**|**Toccata: Scaling Dexterous Hand-Object Tracking with Physics Simulation Gradients**|Wei Zhang Team|[2612.06199](http://arxiv.org/abs/2612.06199)|null|
+|**2026-12-03**|**WAX: Grounding World-Action Representation for Cross-Embodiment Robot Learning**|Zuxuan Wu Team|[2612.06185](http://arxiv.org/abs/2612.06185)|null|
+|**2026-12-03**|**DexTacHIL-RL: Task-Constrained Human Intervention for Visuo-Tactile Dexterous Reinforcement Learning**|Koichi Hashimoto Team|[2612.05756](http://arxiv.org/abs/2612.05756)|null|
+|**2026-12-02**|**AfterMath: Predicting 3D World Motion from Human and Robot Actions**|Homanga Bharadhwaj Team|[2612.04328](http://arxiv.org/abs/2612.04328)|null|
+|**2026-12-02**|**EMR: Efficient and High-Fidelity Motion Retargeting for Humanoids and Dexterous Hands**|Xingxing Zuo Team|[2612.03948](http://arxiv.org/abs/2612.03948)|null|
+|**2026-12-02**|**WARM-T: A Whole Arm Teleoperation Framework for Dexterous Manipulation and Robot Learning**|Fulvio Forni Team|[2612.03667](http://arxiv.org/abs/2612.03667)|null|
+|**2026-12-02**|**UA-WAM: Unified Action Representation For World Action Model**|Yuanxin Zhong Team|[2612.03374](http://arxiv.org/abs/2612.03374)|null|
+|**2026-12-02**|**DexUnison: A Benchmark and Automated Data Engine for Dexterous Manipulation**|Hongsheng Li Team|[2612.03165](http://arxiv.org/abs/2612.03165)|null|
+|**2026-12-02**|**RobotZero: Learning Embodiment-Agnostic Action-Contact World Modeling from Human Videos**|Yiannis Aloimonos Team|[2612.03019](http://arxiv.org/abs/2612.03019)|null|
+|**2026-12-01**|**SageVLA-D0: A Dual-System Framework for High-Frequency Interaction-Aware Dexterous Manipulation**|Weinan Zhang Team|[2612.02556](http://arxiv.org/abs/2612.02556)|null|
 |**2026-12-01**|**DexUnity: Towards Unified Cross-Embodiment World Models for Dexterous Manipulation**|Shiguang Shan Team|[2612.01411](http://arxiv.org/abs/2612.01411)|null|
 |**2026-12-01**|**DexLaWAM: Geometry-Grounded Latent World Action Model for Dexterous Manipulation**|Yutong Ban Team|[2612.00916](http://arxiv.org/abs/2612.00916)|null|
 |**2026-11-30**|**Dexify: Dexterous Hand-Object Retargeting Made Easy with a Differentiable World Model**|Feng Gao Team|[2611.41056](http://arxiv.org/abs/2611.41056)|null|
