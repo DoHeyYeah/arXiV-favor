@@ -2,13 +2,33 @@
 layout: default
 ---
 
-## Updated on 2026.12.07
+## Updated on 2026.12.08
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## Manipulation
 
 | Publish Date | Title | Authors | arXiv | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-04**|**StereoViT: Stereo Vision Transformer for Robust Robot Manipulation**|Haofei Xu Team|[2612.07985](http://arxiv.org/abs/2612.07985)|null|
+|**2026-12-04**|**ReGIC: Reciprocal Geometry Guidance with Image-Layer Coupling for Physically Stable Single-Image Amodal Scene Reconstruction**|Dan Xu Team|[2612.07983](http://arxiv.org/abs/2612.07983)|null|
+|**2026-12-04**|**SDFer: A Feed Forward Signed Distance Function Model**|Ram Vasudevan Team|[2612.07916](http://arxiv.org/abs/2612.07916)|null|
+|**2026-12-04**|**TempoLAM: Stable Event Content and Adaptive Temporal Alignment for Long-Horizon Manipulation**|Huaidong Zhang Team|[2612.07906](http://arxiv.org/abs/2612.07906)|null|
+|**2026-12-04**|**LiteVA: A Compact Task-Conditioned Vision-Action Policy for Real-Time Industrial Manipulation**|Weihao Yu Team|[2612.07734](http://arxiv.org/abs/2612.07734)|null|
+|**2026-12-04**|**EgoNavFlow: Generative Egocentric Forecasting for Indoor Wayfinding**|Peter Kiefer Team|[2612.07645](http://arxiv.org/abs/2612.07645)|null|
+|**2026-12-04**|**How Much Data Does Uzbek Speech Synthesis Need? Fine-Tuning F5-TTS Versus Training VITS**|Mannon Ochilov Team|[2612.07608](http://arxiv.org/abs/2612.07608)|**[link](https://github.com/ilyoskaist/uzbek-tts-data-requirements)**|
+|**2026-12-04**|**AM-TEC: Action-Relevant Multimodal Token Routing via Expert Choice in Vision-Language-Action Models**|Min Wan Team|[2612.07450](http://arxiv.org/abs/2612.07450)|null|
+|**2026-12-04**|**TouchHub: Tactile Retargeting from Human Gloves to Dexterous Hands without Retraining**|Wenbo Ding Team|[2612.07347](http://arxiv.org/abs/2612.07347)|null|
+|**2026-12-04**|**SwiftCrafter: Convergence-Aware Token Routing for Efficient LiDAR-Guided Driving Scene Reconstruction**|Ruohan Zhang Team|[2612.07278](http://arxiv.org/abs/2612.07278)|null|
+|**2026-12-04**|**STIER: Stereo-Anchored, Identity-Aware Metric 4D Hand Egocentric Reconstruction for Robot Learning**|Chao Yu Team|[2612.07222](http://arxiv.org/abs/2612.07222)|null|
+|**2026-12-04**|**LiV3R: Unified Feed-Forward Transformer for Universal Registration Across LiDAR and Vision**|Hisashi Date Team|[2612.07129](http://arxiv.org/abs/2612.07129)|null|
+|**2026-12-04**|**Same Look, Different Physics: Active Online Physical Identification for Precise Manipulation**|Liang Lin Team|[2612.07122](http://arxiv.org/abs/2612.07122)|null|
+|**2026-12-04**|**BennuFork: Scaling Agent Forks at Development Time for LLM-Free Robot Policies**|Lin Shao Team|[2612.07080](http://arxiv.org/abs/2612.07080)|null|
+|**2026-12-04**|**EleNav: Sim-to-Real Social Navigation in Dynamic Elevator Scenes with a Code World Model**|Ruigang Yang Team|[2612.07016](http://arxiv.org/abs/2612.07016)|null|
+|**2026-12-04**|**TRACE: Tracking Intra- and Inter-Chunk Evolution via Action-to-Action Attention for VLA Failure Detection**|Ningyi Xu Team|[2612.06941](http://arxiv.org/abs/2612.06941)|null|
+|**2026-12-04**|**Physics-Aware Generative Trajectory Planning at the Limits of Vehicle Handling**|Seung-Hyun Kong Team|[2612.06910](http://arxiv.org/abs/2612.06910)|null|
+|**2026-12-04**|**$Φ$ -WAM: A Latent World Action Model Conditioned on Control-Relevant Transitions for Vision-Language Manipulation**|Junyu Dong Team|[2612.06836](http://arxiv.org/abs/2612.06836)|null|
+|**2026-12-04**|**Timeline as Interface: Unified Text--Motion Generation and Understanding with Temporal Precision**|Renjing Xu Team|[2612.06805](http://arxiv.org/abs/2612.06805)|null|
+|**2026-12-04**|**GRACE-VLA: Geometry-Guided Rapid and Adaptive Contact-Aware Execution for Flow-Matching Vision-Language-Action Models**|Hao Li Team|[2612.06802](http://arxiv.org/abs/2612.06802)|null|
 |**2026-12-03**|**ControlEarth: Controllable Ultra-High-Resolution Image Generation for Earth Observation**|Junchi Yan Team|[2612.06315](http://arxiv.org/abs/2612.06315)|null|
 |**2026-12-03**|**DexNDF: Object-Aware Geometric Dexterous Hand Priors**|Tolga Birdal Team|[2612.06306](http://arxiv.org/abs/2612.06306)|null|
 |**2026-12-03**|**HeSIV: Heterogeneous System Identification from Videos**|Yizhou Zhao Team|[2612.06279](http://arxiv.org/abs/2612.06279)|null|
@@ -1003,6 +1023,8 @@ layout: default
 
 | Publish Date | Title | Authors | arXiv | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-04**|**MorphMPC: Morphology-Aware Dexterity Transfer Across Embodiments via Differentiable Contact Model Predictive Control**|Haoyong Yu Team|[2612.07741](http://arxiv.org/abs/2612.07741)|null|
+|**2026-12-04**|**TouchHub: Tactile Retargeting from Human Gloves to Dexterous Hands without Retraining**|Wenbo Ding Team|[2612.07347](http://arxiv.org/abs/2612.07347)|null|
 |**2026-12-03**|**DexNDF: Object-Aware Geometric Dexterous Hand Priors**|Tolga Birdal Team|[2612.06306](http://arxiv.org/abs/2612.06306)|null|
 |**2026-12-03**|**RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos**|Koki Nagano Team|[2612.06297](http://arxiv.org/abs/2612.06297)|null|
 |**2026-12-03**|**Toccata: Scaling Dexterous Hand-Object Tracking with Physics Simulation Gradients**|Wei Zhang Team|[2612.06199](http://arxiv.org/abs/2612.06199)|null|
