@@ -1,4 +1,4 @@
-## Updated on 2026.12.08
+## Updated on 2026.12.09
 > Usage instructions: [here](./docs/README.md#usage)
 
 <details>
@@ -13,6 +13,26 @@
 
 |Publish Date|Title|Authors|arXiv|Code|
 |---|---|---|---|---|
+|**2026-12-07**|**LoopViM: Looped Visual Memory Transformer**|Anpei Chen Team|[2612.11715](http://arxiv.org/abs/2612.11715)|**[link](https://github.com/Inception3D/LoopViM)**|
+|**2026-12-07**|**SpaVLA: From Explicit 3D Spatial Understanding to Robotic Manipulation**|Weinan Zhang Team|[2612.11628](http://arxiv.org/abs/2612.11628)|null|
+|**2026-12-07**|**Inference-Time Self-Aligned Drift for Few-Step Flow Matching**|Delu Zeng Team|[2612.11580](http://arxiv.org/abs/2612.11580)|null|
+|**2026-12-07**|**GEAR-Nav: Geometric Energy-Guided Aggregation and Refinement for Vision-Language Navigation**|Dinesh Manocha Team|[2612.11564](http://arxiv.org/abs/2612.11564)|null|
+|**2026-12-07**|**Surface-Structured Deformation Graphs for Dynamic 3D Gaussian Splatting in Colonoscopy**|Thanh Nguyen Canh Team|[2612.11546](http://arxiv.org/abs/2612.11546)|null|
+|**2026-12-07**|**Learning from Relative Difficulty: Reducing the Sample-Noise Confound in Diffusion Models**|Vinay Kumar Verma Team|[2612.11542](http://arxiv.org/abs/2612.11542)|null|
+|**2026-12-07**|**Humanoid World: A Comprehensive Benchmark for Humanoid Loco-Manipulation from Simulation to the Real World**|Jianfei Yang Team|[2612.11498](http://arxiv.org/abs/2612.11498)|null|
+|**2026-12-07**|**ACUC-FM: Anchored Contextual UtilityCalibrated Flow Matching for Multi-Agent Interactive Trajectory Prediction**|Chongfeng Wei Team|[2612.11458](http://arxiv.org/abs/2612.11458)|null|
+|**2026-12-07**|**SignFML: Gloss-Free Sign Language Production via Multi-Scale Latent Flow Matching**|Tho T. Quan Team|[2612.11238](http://arxiv.org/abs/2612.11238)|**[link](https://github.com/ThanhKieuVT/SignFML-BMVC2026)**|
+|**2026-12-07**|**SURA: A Modular and Reconfigurable Architecture for Heterogeneous Surface and Underwater Robotic Systems**|Pedro J. Sanz Team|[2612.11216](http://arxiv.org/abs/2612.11216)|null|
+|**2026-12-07**|**Sheaf-Based Geometric Transport for Structure-Based Drug Design**|Pietro Liò Team|[2612.11198](http://arxiv.org/abs/2612.11198)|null|
+|**2026-12-07**|**Universal crystal structure determination from powder diffraction via deep learning and a closed-loop agentic framework**|Fanyang Mo Team|[2612.11138](http://arxiv.org/abs/2612.11138)|null|
+|**2026-12-07**|**Spectral Flow Matching: Stabilizing Stochastic GFlowNets via Frequency-Domain Regularization**|Johan Verjans Team|[2612.11033](http://arxiv.org/abs/2612.11033)|null|
+|**2026-12-07**|**Mathes: Multi-Agent Tool Harness Framework with Evolving Strategies for Agentic Single-view 3D Reconstruction**|Wenping Wang Team|[2612.10899](http://arxiv.org/abs/2612.10899)|null|
+|**2026-12-07**|**Structure-from-Motion by Looping a Feedforward Transformer**|Johannes Schönberger Team|[2612.10865](http://arxiv.org/abs/2612.10865)|null|
+|**2026-12-07**|**DMVA-GS: Depth-guided Generalizable 3D Gaussian Splatting with Multi-scale Voxel Attention Fusion**|Jianbiao Zhu Team|[2612.10864](http://arxiv.org/abs/2612.10864)|null|
+|**2026-12-07**|**AffordArt: Generating Interaction-Ready Articulated 3D Assets for Robotic Manipulation**|Chenjia Bai Team|[2612.10836](http://arxiv.org/abs/2612.10836)|null|
+|**2026-12-07**|**ActionCap: Robot Action Logs as Free Supervision for Motion Captioning**|Vicente Ordonez Team|[2612.10647](http://arxiv.org/abs/2612.10647)|**[link](https://github.com/Catherine-R-He/ActionCap)**|
+|**2026-12-07**|**Ortho2Policy: Two-Step 3D Manipulation through Orthogonal Coarse-to-Fine Generation**|Yi Xie Team|[2612.10646](http://arxiv.org/abs/2612.10646)|**[link](https://github.com/genius-horse/Ortho2Policy)**|
+|**2026-12-07**|**Feasibility Over Force: A Friction-Cone Wrench Representation for Tactile Dexterous Manipulation**|Bin He Team|[2612.10615](http://arxiv.org/abs/2612.10615)|null|
 |**2026-12-04**|**StereoViT: Stereo Vision Transformer for Robust Robot Manipulation**|Haofei Xu Team|[2612.07985](http://arxiv.org/abs/2612.07985)|null|
 |**2026-12-04**|**ReGIC: Reciprocal Geometry Guidance with Image-Layer Coupling for Physically Stable Single-Image Amodal Scene Reconstruction**|Dan Xu Team|[2612.07983](http://arxiv.org/abs/2612.07983)|null|
 |**2026-12-04**|**SDFer: A Feed Forward Signed Distance Function Model**|Ram Vasudevan Team|[2612.07916](http://arxiv.org/abs/2612.07916)|null|
@@ -1023,12 +1043,25 @@
 |**2026-09-17**|**LYRIC: Language-Driven Physics-Based Character Control for Contact-Rich Whole-Body Object Interaction**|Huaizu Jiang Team|[2609.19688](http://arxiv.org/abs/2609.19688)|null|
 |**2026-09-17**|**Towards High-DoF Dexterous Manipulation through VLA Post-Training**|Yide Liu Team|[2609.19666](http://arxiv.org/abs/2609.19666)|null|
 
-<p align=right>(<a href=#updated-on-20261208>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261209>back to top</a>)</p>
 
 ## Dexterous
 
 |Publish Date|Title|Authors|arXiv|Code|
 |---|---|---|---|---|
+|**2026-12-07**|**ContactForge: Amortizing Dexterous Skill Learning via a Shared Contact-Centric World Model**|Zihang Zhao Team|[2612.11705](http://arxiv.org/abs/2612.11705)|null|
+|**2026-12-07**|**Humanoid World: A Comprehensive Benchmark for Humanoid Loco-Manipulation from Simulation to the Real World**|Jianfei Yang Team|[2612.11498](http://arxiv.org/abs/2612.11498)|null|
+|**2026-12-07**|**Memory-Augmented MPC for Human-Following robot in Cluttered Environments**|Sukruthi Chidananda Team|[2612.11313](http://arxiv.org/abs/2612.11313)|null|
+|**2026-12-07**|**ELLSA-Bench: Towards Omnimodal Benchmarking of Closed-Loop Human-Scene-Robot Interaction**|Chao Zhang Team|[2612.11226](http://arxiv.org/abs/2612.11226)|null|
+|**2026-12-07**|**Dex-DAgger: Correcting Dexterous Hand Policies with a Compliant Active Leader Glove**|Yuke Zhu Team|[2612.10550](http://arxiv.org/abs/2612.10550)|null|
+|**2026-12-07**|**DexWavelet: Wavelet-Domain Action Refinement for Dexterous Embodied Policies**|Guanzhong Tian Team|[2612.10186](http://arxiv.org/abs/2612.10186)|null|
+|**2026-12-07**|**MuscleMan: Safe Humanoid Whole-Body Dexterous Loco-Manipulation of Heavy Objects**|Shayegan Omidshafiei Team|[2612.10181](http://arxiv.org/abs/2612.10181)|null|
+|**2026-12-07**|**DexFIT: Force Informed Transfer for Dexterous Manipulation using Kinematically Isomorphic Tactile Glove**|Donghyun Hwang Team|[2612.10136](http://arxiv.org/abs/2612.10136)|null|
+|**2026-12-06**|**ConAct: Contact as Action for Multi-Fingered Robot Hand Policies from Human Videos**|Jinwoo Shin Team|[2612.09925](http://arxiv.org/abs/2612.09925)|null|
+|**2026-12-05**|**PowerVLA: A Progress-Guided and Execution-Aware Vision-Language-Action Framework for Power Distribution Operations**|Guozheng Peng Team|[2612.09076](http://arxiv.org/abs/2612.09076)|null|
+|**2026-12-05**|**TopoDex: Topology-Structured Action Generation for Dexterous Vision-Language-Action Models**|Yihang Li Team|[2612.08770](http://arxiv.org/abs/2612.08770)|null|
+|**2026-12-05**|**SG2Dex: Transferring Gripper VLAs to Dexterous Hands via Selective Adaptation**|Hao Dong Team|[2612.08689](http://arxiv.org/abs/2612.08689)|null|
+|**2026-12-05**|**RoVLA: Hierarchical Ground-and-Align Post-Training for Video-Pretrained VLAs**|Junyu Dong Team|[2612.08606](http://arxiv.org/abs/2612.08606)|null|
 |**2026-12-04**|**MorphMPC: Morphology-Aware Dexterity Transfer Across Embodiments via Differentiable Contact Model Predictive Control**|Haoyong Yu Team|[2612.07741](http://arxiv.org/abs/2612.07741)|null|
 |**2026-12-04**|**TouchHub: Tactile Retargeting from Human Gloves to Dexterous Hands without Retraining**|Wenbo Ding Team|[2612.07347](http://arxiv.org/abs/2612.07347)|null|
 |**2026-12-03**|**DexNDF: Object-Aware Geometric Dexterous Hand Priors**|Tolga Birdal Team|[2612.06306](http://arxiv.org/abs/2612.06306)|null|
@@ -1262,5 +1295,5 @@
 |**2026-09-14**|**WLA $^3$ : World Latent Action Modeling for Semantics, Dynamics, and Kinematics**|Jiawei Li Team|[2609.15870](http://arxiv.org/abs/2609.15870)|null|
 |**2026-09-14**|**Bench2Dex: Benchmarking Visuo-Tactile Bimanual Dexterous Manipulation Across Dexterous Hands**|Junchi Yan Team|[2609.15726](http://arxiv.org/abs/2609.15726)|null|
 
-<p align=right>(<a href=#updated-on-20261208>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261209>back to top</a>)</p>
 
