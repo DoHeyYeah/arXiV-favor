@@ -2,13 +2,33 @@
 layout: default
 ---
 
-## Updated on 2026.12.09
+## Updated on 2026.12.10
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## Manipulation
 
 | Publish Date | Title | Authors | arXiv | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-08**|**Noise Schedule Tuning for Flow Matching**|Weina Wang Team|[2612.13634](http://arxiv.org/abs/2612.13634)|null|
+|**2026-12-08**|**VLA-HIL: Hardware-Aware Closed-Loop Evaluation of VLA Policies on Embedded Platforms**|Hashem Haghbayan Team|[2612.13613](http://arxiv.org/abs/2612.13613)|null|
+|**2026-12-08**|**MobileMambaV2: Scaling Multi-Receptive Visual Mamba Networks**|Ming-Hsuan Yang Team|[2612.13492](http://arxiv.org/abs/2612.13492)|null|
+|**2026-12-08**|**CoEvoDAgger: A Self-Improving Agentic DAgger Framework for Robot Manipulation**|Hao Dong Team|[2612.13474](http://arxiv.org/abs/2612.13474)|null|
+|**2026-12-08**|**Beyond the Executed Prefix: Risk-Aware Full-Chunk Optimization for Robotic Manipulation**|Xiao He Team|[2612.13380](http://arxiv.org/abs/2612.13380)|null|
+|**2026-12-08**|**MotionMontage: Towards Controllable Cinematic Human-Camera Motion Generation**|Xiu Li Team|[2612.13372](http://arxiv.org/abs/2612.13372)|null|
+|**2026-12-08**|**WholeDex: Hand Pose as an Interface for Whole-Body Dexterous Interaction Generation from Human Videos**|Ping Tan Team|[2612.13359](http://arxiv.org/abs/2612.13359)|null|
+|**2026-12-08**|**Task-conditioned Generative Design of Robotic Hands with Simulation in the Loop**|Josie Hughes Team|[2612.13247](http://arxiv.org/abs/2612.13247)|null|
+|**2026-12-08**|**OASIS: Multi-Modal Oblique-to-Aerial Synthesis via Latent Spatial Priors in VLMs**|Ligang Liu Team|[2612.13200](http://arxiv.org/abs/2612.13200)|null|
+|**2026-12-08**|**GraphGit: A Robotic Manipulation System with Scene-Graph Memory and Checkable World Modeling**|Bokui Chen Team|[2612.13192](http://arxiv.org/abs/2612.13192)|null|
+|**2026-12-08**|**PIVOT: Policy Improvement via Trust-Region Optimization from Deployment Experience**|Huazhe Xu Team|[2612.13002](http://arxiv.org/abs/2612.13002)|null|
+|**2026-12-08**|**RoboAct-WorldVLA: Reinforcing Action Generation with a Latent Action-Understanding World Model**|Qiang Nie Team|[2612.12818](http://arxiv.org/abs/2612.12818)|null|
+|**2026-12-08**|**Integrating Symbolic and World Model Planning via Learned Abstraction and Concretization**|Changjoo Nam Team|[2612.12812](http://arxiv.org/abs/2612.12812)|null|
+|**2026-12-08**|**ViTacDex: Visuo-Tactile Policy Learning for Dexterous In-hand Object Reorientation**|Nathan F. Lepora Team|[2612.12760](http://arxiv.org/abs/2612.12760)|null|
+|**2026-12-08**|**A Portable Data Collection System with Human Gaze toward Coarse-to-Fine Imitation Learning**|Daehyung Park Team|[2612.12717](http://arxiv.org/abs/2612.12717)|null|
+|**2026-12-08**|**State-Aware Adaptive Task Synthesis for Goal-Oriented Multimodal Planning**|Lifu Huang Team|[2612.12715](http://arxiv.org/abs/2612.12715)|null|
+|**2026-12-08**|**Advances in Neural Optimal Transport**|Théo Uscidda Team|[2612.12713](http://arxiv.org/abs/2612.12713)|null|
+|**2026-12-08**|**GS-Filter: Neural Filtering for Anti-Aliased 3D Gaussian Splatting**|Jie Guo Team|[2612.12680](http://arxiv.org/abs/2612.12680)|null|
+|**2026-12-08**|**RAEM: Retrieval-Aware Episodic Memory with Hindsight Credit Assignment for Long-Horizon Robotic Manipulation**|Yuan Qi Team|[2612.12668](http://arxiv.org/abs/2612.12668)|null|
+|**2026-12-08**|**PhaseTex: Phase-Guided Multi-View Texture Attacks on Vision-Language-Action Models**|Yanwen Guo Team|[2612.12638](http://arxiv.org/abs/2612.12638)|null|
 |**2026-12-07**|**LoopViM: Looped Visual Memory Transformer**|Anpei Chen Team|[2612.11715](http://arxiv.org/abs/2612.11715)|**[link](https://github.com/Inception3D/LoopViM)**|
 |**2026-12-07**|**SpaVLA: From Explicit 3D Spatial Understanding to Robotic Manipulation**|Weinan Zhang Team|[2612.11628](http://arxiv.org/abs/2612.11628)|null|
 |**2026-12-07**|**Inference-Time Self-Aligned Drift for Few-Step Flow Matching**|Delu Zeng Team|[2612.11580](http://arxiv.org/abs/2612.11580)|null|
@@ -1043,6 +1063,7 @@ layout: default
 
 | Publish Date | Title | Authors | arXiv | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-08**|**Scale2Act: Exploring Efficient Embodied Pretraining Recipe with Egocentric and Robot Experience**|Xiaobao Wei Team|[2612.13357](http://arxiv.org/abs/2612.13357)|null|
 |**2026-12-07**|**ContactForge: Amortizing Dexterous Skill Learning via a Shared Contact-Centric World Model**|Zihang Zhao Team|[2612.11705](http://arxiv.org/abs/2612.11705)|null|
 |**2026-12-07**|**Humanoid World: A Comprehensive Benchmark for Humanoid Loco-Manipulation from Simulation to the Real World**|Jianfei Yang Team|[2612.11498](http://arxiv.org/abs/2612.11498)|null|
 |**2026-12-07**|**Memory-Augmented MPC for Human-Following robot in Cluttered Environments**|Sukruthi Chidananda Team|[2612.11313](http://arxiv.org/abs/2612.11313)|null|
