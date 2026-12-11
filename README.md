@@ -1,4 +1,4 @@
-## Updated on 2026.12.10
+## Updated on 2026.12.11
 > Usage instructions: [here](./docs/README.md#usage)
 
 <details>
@@ -13,6 +13,26 @@
 
 |Publish Date|Title|Authors|arXiv|Code|
 |---|---|---|---|---|
+|**2026-12-09**|**CROSSBOW: Efficient Cross-gated 4D Representation Refinement Built On Frozen Weights for High-Resolution Reconstruction**|Thiemo Alldieck Team|[2612.15486](http://arxiv.org/abs/2612.15486)|null|
+|**2026-12-09**|**DiFF3R: Distractor-Free Feed-Forward 3D Reconstruction via Cross-View Feature Completion**|Seungryong Kim Team|[2612.15485](http://arxiv.org/abs/2612.15485)|null|
+|**2026-12-09**|**Beyond Motion Copying: Instruction-Guided Character Animation via Instruction Contrast**|Xue Bai Team|[2612.15464](http://arxiv.org/abs/2612.15464)|null|
+|**2026-12-09**|**Conformal Uncertainty Calibration for 3D Gaussian Splatting**|Theo Gevers Team|[2612.15426](http://arxiv.org/abs/2612.15426)|**[link](https://github.com/basakmelisocal/conformal-3dgs)**|
+|**2026-12-09**|**Aion: Unified 4D Reconstruction, Tracking, and Forecasting in Continuous Time**|Matthew Brown Team|[2612.15409](http://arxiv.org/abs/2612.15409)|null|
+|**2026-12-09**|**Efficient Real-World RL Post-Training in OOD Environments**|Dmitry Berenson Team|[2612.15351](http://arxiv.org/abs/2612.15351)|null|
+|**2026-12-09**|**Steer-S1: Scaling World-Action Models via Steerability Pretraining**|Ping Tan Team|[2612.15277](http://arxiv.org/abs/2612.15277)|null|
+|**2026-12-09**|**A Benchmark for Zero-Shot Temporal Action Detection with Multimodal Large Language Models**|Hong Zhang Team|[2612.15254](http://arxiv.org/abs/2612.15254)|null|
+|**2026-12-09**|**Genius-Holo: Unified Robot Learning with Semantic World Prediction**|Lu Chen Team|[2612.15208](http://arxiv.org/abs/2612.15208)|null|
+|**2026-12-09**|**AgentReconArena: Benchmarking VLM Agents on 3D Reconstruction**|Matthias Nießner Team|[2612.15179](http://arxiv.org/abs/2612.15179)|null|
+|**2026-12-09**|**Atom-0.5: Continual Pretraining of World Action Models from Human Egocentric and Robot Data**|Jiayu Chen Team|[2612.15177](http://arxiv.org/abs/2612.15177)|null|
+|**2026-12-09**|**Adaptive Spatial Reasoning with Evolving Visual Expert Selection**|Hakan Bilen Team|[2612.15172](http://arxiv.org/abs/2612.15172)|null|
+|**2026-12-09**|**AGX Cave: A Physics-Based Learning Framework for Autonomous Heavy Machinery and Mobile Robots**|Martin Servin Team|[2612.15111](http://arxiv.org/abs/2612.15111)|**[link](https://github.com/Algoryx/agxcave)**|
+|**2026-12-09**|**RoboLive: Real-Time Robot Manipulation with Vision Language Models through Latent Grounding**|Huan Zhang Team|[2612.15093](http://arxiv.org/abs/2612.15093)|null|
+|**2026-12-09**|**SpecRUA: Speculative Robot-Use Agents**|Peng Zhao Team|[2612.14929](http://arxiv.org/abs/2612.14929)|null|
+|**2026-12-09**|**PRESAGE: Predictive RErouting for Safe Action GEneration**|Takato Horii Team|[2612.14886](http://arxiv.org/abs/2612.14886)|null|
+|**2026-12-09**|**Multi-Reference Steering of Frozen Image Generators via Learned Feedback and Spatial Composition**|Zahed Rahmati Team|[2612.14843](http://arxiv.org/abs/2612.14843)|null|
+|**2026-12-09**|**Expert-Inversion Priors: Where Frozen Flow-Matching Policies Should Begin**|Zhiyuan Ma Team|[2612.14764](http://arxiv.org/abs/2612.14764)|null|
+|**2026-12-09**|**FlashVLA: Wiener-Gated Asynchronous Event-VLA for High-Speed, Extreme Low-Light, and 3D Dynamic Manipulation**|Jianing Li Team|[2612.14717](http://arxiv.org/abs/2612.14717)|null|
+|**2026-12-09**|**Latent Motion Alignment for Video Diffusion**|Björn Ommer Team|[2612.14631](http://arxiv.org/abs/2612.14631)|**[link](https://github.com/CompVis/latent-motion-alignment)**|
 |**2026-12-08**|**Noise Schedule Tuning for Flow Matching**|Weina Wang Team|[2612.13634](http://arxiv.org/abs/2612.13634)|null|
 |**2026-12-08**|**VLA-HIL: Hardware-Aware Closed-Loop Evaluation of VLA Policies on Embedded Platforms**|Hashem Haghbayan Team|[2612.13613](http://arxiv.org/abs/2612.13613)|null|
 |**2026-12-08**|**MobileMambaV2: Scaling Multi-Receptive Visual Mamba Networks**|Ming-Hsuan Yang Team|[2612.13492](http://arxiv.org/abs/2612.13492)|null|
@@ -1063,12 +1083,15 @@
 |**2026-09-17**|**LYRIC: Language-Driven Physics-Based Character Control for Contact-Rich Whole-Body Object Interaction**|Huaizu Jiang Team|[2609.19688](http://arxiv.org/abs/2609.19688)|null|
 |**2026-09-17**|**Towards High-DoF Dexterous Manipulation through VLA Post-Training**|Yide Liu Team|[2609.19666](http://arxiv.org/abs/2609.19666)|null|
 
-<p align=right>(<a href=#updated-on-20261210>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
 
 ## Dexterous
 
 |Publish Date|Title|Authors|arXiv|Code|
 |---|---|---|---|---|
+|**2026-12-09**|**Atom-0.5: Continual Pretraining of World Action Models from Human Egocentric and Robot Data**|Jiayu Chen Team|[2612.15177](http://arxiv.org/abs/2612.15177)|null|
+|**2026-12-09**|**DexCoRe: Hand-Only Dexterous Retargeting from Offline Hand--Object Interactions**|Yilin Mo Team|[2612.14623](http://arxiv.org/abs/2612.14623)|null|
+|**2026-12-09**|**TACT: Tactile Adaptive Control by Tuning Generative Noise for Dexterous Hands**|Jianfei Yang Team|[2612.14276](http://arxiv.org/abs/2612.14276)|null|
 |**2026-12-08**|**Scale2Act: Exploring Efficient Embodied Pretraining Recipe with Egocentric and Robot Experience**|Xiaobao Wei Team|[2612.13357](http://arxiv.org/abs/2612.13357)|null|
 |**2026-12-07**|**ContactForge: Amortizing Dexterous Skill Learning via a Shared Contact-Centric World Model**|Zihang Zhao Team|[2612.11705](http://arxiv.org/abs/2612.11705)|null|
 |**2026-12-07**|**Humanoid World: A Comprehensive Benchmark for Humanoid Loco-Manipulation from Simulation to the Real World**|Jianfei Yang Team|[2612.11498](http://arxiv.org/abs/2612.11498)|null|
@@ -1316,5 +1339,5 @@
 |**2026-09-14**|**WLA $^3$ : World Latent Action Modeling for Semantics, Dynamics, and Kinematics**|Jiawei Li Team|[2609.15870](http://arxiv.org/abs/2609.15870)|null|
 |**2026-09-14**|**Bench2Dex: Benchmarking Visuo-Tactile Bimanual Dexterous Manipulation Across Dexterous Hands**|Junchi Yan Team|[2609.15726](http://arxiv.org/abs/2609.15726)|null|
 
-<p align=right>(<a href=#updated-on-20261210>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
 
