@@ -2,13 +2,33 @@
 layout: default
 ---
 
-## Updated on 2026.12.11
+## Updated on 2026.12.12
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## Manipulation
 
 | Publish Date | Title | Authors | arXiv | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-10**|**Code as Pixels: Language Model Programs for Better Image Diffusion**|Yue Wang Team|[2612.17346](http://arxiv.org/abs/2612.17346)|null|
+|**2026-12-10**|**Learning Acoustic Scene Decomposition**|Mingmin Zhao Team|[2612.17263](http://arxiv.org/abs/2612.17263)|null|
+|**2026-12-10**|**Which SDE Does Bridge Matching Learn from Time Series?**|Tim Jahn Team|[2612.17252](http://arxiv.org/abs/2612.17252)|null|
+|**2026-12-10**|**Algebraic Velocity Fields: Structured Neural Parameterizations for Flow Matching**|Adhiraj Banerjee Team|[2612.17207](http://arxiv.org/abs/2612.17207)|null|
+|**2026-12-10**|**Energy-Guided Functional Flow Matching for Soliton Generation**|Claudio Muñoz Team|[2612.17043](http://arxiv.org/abs/2612.17043)|null|
+|**2026-12-10**|**DoS-VLA: Distilling Optimized Safety Policies into Vision-Language-Action Models**|Wenjun Wu Team|[2612.17024](http://arxiv.org/abs/2612.17024)|null|
+|**2026-12-10**|**MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos**|Xiangyang Ji Team|[2612.16918](http://arxiv.org/abs/2612.16918)|null|
+|**2026-12-10**|**CodeScaff: From Agent-Written Programs to Zero-Shot Mobile Bimanual Visuomotor Policies**|Weiming Zhi Team|[2612.16912](http://arxiv.org/abs/2612.16912)|null|
+|**2026-12-10**|**Simulator-Based Machine Learning for Picking Up and Manipulating Tangled Wires**|Jad Tarifi Team|[2612.16904](http://arxiv.org/abs/2612.16904)|null|
+|**2026-12-10**|**TimeResGS: Temporally Resamplable 4D Gaussian Splatting for Volumetric Video**|Yebin Liu Team|[2612.16838](http://arxiv.org/abs/2612.16838)|null|
+|**2026-12-10**|**CARE-OPD: CAlibrated Reward Extrapolation for Multi-Teacher On-Policy Distillation of Flow-Matching Models**|Xiaoyang Wang Team|[2612.16783](http://arxiv.org/abs/2612.16783)|**[link](https://github.com/tankuccino/CARE-OPD)**|
+|**2026-12-10**|**NeuSOGA2.5D: Multi-View Neuro-Symbolic Implicit Geometric Abstraction**|Jie Tian Team|[2612.16721](http://arxiv.org/abs/2612.16721)|null|
+|**2026-12-10**|**SeisFlow: A Reusable Generative-Prior Framework for Unified Seismic Processing**|Tariq Alkhalifah Team|[2612.16654](http://arxiv.org/abs/2612.16654)|null|
+|**2026-12-10**|**OT-Steering: Inference-time Scaling and Steering of Diffusion Models Via Optimal Transport**|Min Zhang Team|[2612.16641](http://arxiv.org/abs/2612.16641)|null|
+|**2026-12-10**|**SAFE: Enhancing Time Series Anomaly Detection with Spectral-Anchor Guided Flow Matching**|Chao Li Team|[2612.16613](http://arxiv.org/abs/2612.16613)|null|
+|**2026-12-10**|**TesserOn: Synchronized Multi-View Video Virtual Try-On from a Single Video**|Meysam Madadi Team|[2612.16588](http://arxiv.org/abs/2612.16588)|null|
+|**2026-12-10**|**Brain-VPA: A Unified Eight-Part Cortico-Cerebellar Architecture for Multi-Rate Embodied Control**|Yeonseok Lee Team|[2612.16461](http://arxiv.org/abs/2612.16461)|null|
+|**2026-12-10**|**Generative Search Steps for Black-Box Optimization**|Biao Luo Team|[2612.16449](http://arxiv.org/abs/2612.16449)|null|
+|**2026-12-10**|**FocalRoute: Where to Focus, What to Preserve for Visual Token Compression in Vision-Language-Action Models**|Li Du Team|[2612.16444](http://arxiv.org/abs/2612.16444)|null|
+|**2026-12-10**|**GeoRefiner: Geometry-Conditioned Plug-and-Play Action Refinement for Vision-Language-Action Models**|Jiayu Chen Team|[2612.16438](http://arxiv.org/abs/2612.16438)|null|
 |**2026-12-09**|**CROSSBOW: Efficient Cross-gated 4D Representation Refinement Built On Frozen Weights for High-Resolution Reconstruction**|Thiemo Alldieck Team|[2612.15486](http://arxiv.org/abs/2612.15486)|null|
 |**2026-12-09**|**DiFF3R: Distractor-Free Feed-Forward 3D Reconstruction via Cross-View Feature Completion**|Seungryong Kim Team|[2612.15485](http://arxiv.org/abs/2612.15485)|null|
 |**2026-12-09**|**Beyond Motion Copying: Instruction-Guided Character Animation via Instruction Contrast**|Xue Bai Team|[2612.15464](http://arxiv.org/abs/2612.15464)|null|
@@ -1083,6 +1103,11 @@ layout: default
 
 | Publish Date | Title | Authors | arXiv | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-10**|**Generative Action Synthesis: Inferring Robot Actions from Kinematic Demonstrations**|Zhenjia Xu Team|[2612.17334](http://arxiv.org/abs/2612.17334)|null|
+|**2026-12-10**|**UpMimic: Unified Physical Grounding of Heterogeneous Motion and Diverse Shapes in Human-Object Interaction**|Yuxuan Xue Team|[2612.17239](http://arxiv.org/abs/2612.17239)|null|
+|**2026-12-10**|**REVEAL: Agentic In-Hand Manipulation for Visual Exploration**|Renjing Xu Team|[2612.16866](http://arxiv.org/abs/2612.16866)|null|
+|**2026-12-10**|**REUSE: REgrasping for USE in Task-Conditioned In-Hand Manipulation**|Zhanpeng Jin Team|[2612.16579](http://arxiv.org/abs/2612.16579)|null|
+|**2026-12-10**|**Learning Latent Skills for Hierarchical World Models**|Si Wu Team|[2612.16244](http://arxiv.org/abs/2612.16244)|null|
 |**2026-12-09**|**Atom-0.5: Continual Pretraining of World Action Models from Human Egocentric and Robot Data**|Jiayu Chen Team|[2612.15177](http://arxiv.org/abs/2612.15177)|null|
 |**2026-12-09**|**DexCoRe: Hand-Only Dexterous Retargeting from Offline Hand--Object Interactions**|Yilin Mo Team|[2612.14623](http://arxiv.org/abs/2612.14623)|null|
 |**2026-12-09**|**TACT: Tactile Adaptive Control by Tuning Generative Noise for Dexterous Hands**|Jianfei Yang Team|[2612.14276](http://arxiv.org/abs/2612.14276)|null|
