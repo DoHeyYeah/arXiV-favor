@@ -34,12 +34,12 @@
 |**2026-12-10**|**FocalRoute: Where to Focus, What to Preserve for Visual Token Compression in Vision-Language-Action Models**|Li Du Team|[2612.16444](http://arxiv.org/abs/2612.16444)|null|
 |**2026-12-10**|**GeoRefiner: Geometry-Conditioned Plug-and-Play Action Refinement for Vision-Language-Action Models**|Jiayu Chen Team|[2612.16438](http://arxiv.org/abs/2612.16438)|null|
 |**2026-12-09**|**CROSSBOW: Efficient Cross-gated 4D Representation Refinement Built On Frozen Weights for High-Resolution Reconstruction**|Thiemo Alldieck Team|[2612.15486](http://arxiv.org/abs/2612.15486)|null|
-|**2026-12-09**|**DiFF3R: Distractor-Free Feed-Forward 3D Reconstruction via Cross-View Feature Completion**|Seungryong Kim Team|[2612.15485](http://arxiv.org/abs/2612.15485)|null|
+|**2026-12-09**|**DiFF3R: Distractor-Free Feed-Forward 3D Reconstruction via Cross-View Feature Completion**|Seungryong Kim Team|[2612.15485](http://arxiv.org/abs/2612.15485)|**[link](https://github.com/cvlab-kaist/DiFF3R)|
 |**2026-12-09**|**Beyond Motion Copying: Instruction-Guided Character Animation via Instruction Contrast**|Xue Bai Team|[2612.15464](http://arxiv.org/abs/2612.15464)|null|
 |**2026-12-09**|**Conformal Uncertainty Calibration for 3D Gaussian Splatting**|Theo Gevers Team|[2612.15426](http://arxiv.org/abs/2612.15426)|**[link](https://github.com/basakmelisocal/conformal-3dgs)**|
-|**2026-12-09**|**Aion: Unified 4D Reconstruction, Tracking, and Forecasting in Continuous Time**|Matthew Brown Team|[2612.15409](http://arxiv.org/abs/2612.15409)|null|
-|**2026-12-09**|**Efficient Real-World RL Post-Training in OOD Environments**|Dmitry Berenson Team|[2612.15351](http://arxiv.org/abs/2612.15351)|null|
-|**2026-12-09**|**Steer-S1: Scaling World-Action Models via Steerability Pretraining**|Ping Tan Team|[2612.15277](http://arxiv.org/abs/2612.15277)|null|
+|**2026-12-09**|**Aion: Unified 4D Reconstruction, Tracking, and Forecasting in Continuous Time**|Matthew Brown Team|[2612.15409](http://arxiv.org/abs/2612.15409)|**[link](https://github.com/aion-4d/aion-4d.github.io)|
+|**2026-12-09**|**Efficient Real-World RL Post-Training in OOD Environments**|Dmitry Berenson Team|[2612.15351](http://arxiv.org/abs/2612.15351)|**[link](https://github.com/UM-ARM-Lab/DEPO)|
+|**2026-12-09**|**Steer-S1: Scaling World-Action Models via Steerability Pretraining**|Ping Tan Team|[2612.15277](http://arxiv.org/abs/2612.15277)|**[link](https://github.com/hanyangyu1021/Steer-S1)|
 |**2026-12-09**|**A Benchmark for Zero-Shot Temporal Action Detection with Multimodal Large Language Models**|Hong Zhang Team|[2612.15254](http://arxiv.org/abs/2612.15254)|null|
 |**2026-12-09**|**Genius-Holo: Unified Robot Learning with Semantic World Prediction**|Lu Chen Team|[2612.15208](http://arxiv.org/abs/2612.15208)|null|
 |**2026-12-09**|**AgentReconArena: Benchmarking VLM Agents on 3D Reconstruction**|Matthias Nießner Team|[2612.15179](http://arxiv.org/abs/2612.15179)|null|
@@ -243,7 +243,7 @@
 |**2026-11-20**|**PennyGS: Full Resolution 3DGS Training in Minutes on Consumer GPUs**|Wei Tsang Ooi Team|[2611.27525](http://arxiv.org/abs/2611.27525)|null|
 |**2026-11-20**|**Ego4Gen: Generating Geometry-Grounded Motion Tokens as a World-Action Interface**|Weiyang Lin Team|[2611.27513](http://arxiv.org/abs/2611.27513)|null|
 |**2026-11-20**|**Solar-Conditioned Flow Matching for Multitemporal Aerial Visible-to-Infrared Image Translation**|Zhenfeng Shao Team|[2611.27501](http://arxiv.org/abs/2611.27501)|null|
-|**2026-11-20**|**GenPA: Image Generators as Efficient Robot Policies**|Shengbo Eben Li Team|[2611.27446](http://arxiv.org/abs/2611.27446)|null|
+|**2026-11-20**|**GenPA: Image Generators as Efficient Robot Policies**|Shengbo Eben Li Team|[2611.27446](http://arxiv.org/abs/2611.27446)|**[link](https://github.com/deng-zian/GenPA)|
 |**2026-11-20**|**BladeR: Scalable, Shape-Guided 3D Reconstruction of Wind Turbine Blades from UAV Imagery**|Hiep Luong Team|[2611.27407](http://arxiv.org/abs/2611.27407)|null|
 |**2026-11-20**|**ManipScope: A Diagnostic Benchmark for Instruction Following and Generalization in Robotic Manipulation**|Jiahu Qin Team|[2611.27305](http://arxiv.org/abs/2611.27305)|null|
 |**2026-11-20**|**HermiteTwin: Bicubic Hermite Shell Digital Twins for Contact-Rich Deformable Manipulation**|Bo Ren Team|[2611.27282](http://arxiv.org/abs/2611.27282)|null|
@@ -446,13 +446,13 @@
 |**2026-11-05**|**TactileLab: Sim-to-Real Dexterous Robot Manipulation with Efficient Shear-Sensitive Tactile Simulation**|Nathan F. Lepora Team|[2611.07881](http://arxiv.org/abs/2611.07881)|null|
 |**2026-11-05**|**Estimating Spectrum-Free Information Bounds for Generative Surrogates Beyond Conditional Collapse**|Sourabh Dube Team|[2611.07826](http://arxiv.org/abs/2611.07826)|**[link](https://github.com/NotArsenic/Estimating-Spectrum-Free-Information-Bounds-for-Generative-Surrogates-Beyond-Conditional-Collapse)|
 |**2026-11-04**|**From Pixels to Actions - Towards Native Vision-Language-Action Policies**|Ziwei Liu Team|[2611.06918](http://arxiv.org/abs/2611.06918)|**[link](https://github.com/EvolvingLMMs-Lab/NEO/tree/main/VLAKit)**|
-|**2026-11-04**|**Rethinking Self-Repair in Code-as-Policy Agents: What Drives Retry Success?**|Ayushman Singh Team|[2611.06863](http://arxiv.org/abs/2611.06863)|null|
+|**2026-11-04**|**Rethinking Self-Repair in Code-as-Policy Agents: What Drives Retry Success?**|Ayushman Singh Team|[2611.06863](http://arxiv.org/abs/2611.06863)|**[link](https://github.com/siddharthaphale/roborepair)|
 |**2026-11-04**|**Trainspotting: Learning Object-Centric 3D Reconstruction from Found Photos**|Noah Snavely Team|[2611.06849](http://arxiv.org/abs/2611.06849)|null|
 |**2026-11-04**|**VA-TDM: A Unified View for Improving Few-Step Diffusion Models by Velocity Adversarial Distillation**|Tianyang Hu Team|[2611.06796](http://arxiv.org/abs/2611.06796)|**[link](https://github.com/Luo-Yihong/VA-TDM)**|
 |**2026-11-04**|**Energy-Guided Transport for Projection-Free Physics-Informed Flow Matching**|Danilo Comminiello Team|[2611.06711](http://arxiv.org/abs/2611.06711)|null|
 |**2026-11-04**|**Interactive World Simulation with Cosmos for Physical AI**|Rick Zhuang Team|[2611.06627](http://arxiv.org/abs/2611.06627)|null|
 |**2026-11-04**|**$A^3$ -VLA: Automatic Perception-Guided Attention Alignment for Robot Manipulation**|Hui Xiong Team|[2611.06447](http://arxiv.org/abs/2611.06447)|null|
-|**2026-11-04**|**Unaligned Image Guided Denoising via Cross-modal Conditional Flow Matching**|Hui-Liang Shen Team|[2611.06422](http://arxiv.org/abs/2611.06422)|null|
+|**2026-11-04**|**Unaligned Image Guided Denoising via Cross-modal Conditional Flow Matching**|Hui-Liang Shen Team|[2611.06422](http://arxiv.org/abs/2611.06422)|**[link](https://github.com/RM-Zhang/UGD-FM)|
 |**2026-11-04**|**Ruby-OPD: Enhancing Pronunciation Controllability and Accuracy for Flow-Matching Text-to-Speech via On-Policy Distillation**|Zhenpeng Zhan Team|[2611.06403](http://arxiv.org/abs/2611.06403)|null|
 |**2026-11-04**|**Vortex-Induced Torque in Grasping Soft Objects: Influence of Geometry and Pneumatic Parameters**|Yukiyasu Domae Team|[2611.06359](http://arxiv.org/abs/2611.06359)|null|
 |**2026-11-04**|**Consistency Learning and Distillation for One-Step MIMO-OFDM Channel Estimation**|Qiwen Wang Team|[2611.06271](http://arxiv.org/abs/2611.06271)|null|
@@ -645,13 +645,13 @@
 |**2026-10-21**|**Progressive Permutation Alignment with Temperature-Controlled Spectral Sharpening**|Yuki Uranishi Team|[2610.29396](http://arxiv.org/abs/2610.29396)|null|
 |**2026-10-21**|**Integrating Flow Matching and Model Predictive Control for Safe Robot Navigation**|Rolf Findeisen Team|[2610.29377](http://arxiv.org/abs/2610.29377)|null|
 |**2026-10-21**|**Compositional neural networks for multimodal X-ray and neutron scattering inversion**|Frank Schreiber Team|[2610.29362](http://arxiv.org/abs/2610.29362)|null|
-|**2026-10-20**|**AEON: Unifying Video and 3D World Models**|Junsheng Zhou Team|[2610.28631](http://arxiv.org/abs/2610.28631)|null|
+|**2026-10-20**|**AEON: Unifying Video and 3D World Models**|Junsheng Zhou Team|[2610.28631](http://arxiv.org/abs/2610.28631)|**[link](https://github.com/weiqi-zhang/AEON)|
 |**2026-10-20**|**UniWALM: Unified World Action Language Model for Embodied Robot Control**|Jeroen Vanbaar Team|[2610.28626](http://arxiv.org/abs/2610.28626)|null|
-|**2026-10-20**|**Physical Canvas: A Vision Tactile World Model For Robot Policy Evaluation And Learning**|Qichao Zhang Team|[2610.28613](http://arxiv.org/abs/2610.28613)|null|
+|**2026-10-20**|**Physical Canvas: A Vision Tactile World Model For Robot Policy Evaluation And Learning**|Qichao Zhang Team|[2610.28613](http://arxiv.org/abs/2610.28613)|**[link](https://github.com/OpenPhoenix-Team/PhysCanvas)|
 |**2026-10-20**|**Large Flow Language Models**|Jinwoo Kim Team|[2610.28559](http://arxiv.org/abs/2610.28559)|**[link](https://github.com/lafa-gh/large-flow-lms)**|
 |**2026-10-20**|**Latent Bridge: From Video Latents to 3D Geometry via Feature Alignment**|Xinggang Wang Team|[2610.28521](http://arxiv.org/abs/2610.28521)|**[link](https://github.com/hustvl/Latent-Bridge)**|
-|**2026-10-20**|**RayCo4D: Ray-Conditioned Continuous Motion Model for Monocular 4D Dynamic Reconstruction**|Hao Zhang Team|[2610.28351](http://arxiv.org/abs/2610.28351)|null|
-|**2026-10-20**|**Large Multimodal Models for Direct Robot Control: GPT-6 as a Beginning**|Zhihe Lu Team|[2610.28259](http://arxiv.org/abs/2610.28259)|null|
+|**2026-10-20**|**RayCo4D: Ray-Conditioned Continuous Motion Model for Monocular 4D Dynamic Reconstruction**|Hao Zhang Team|[2610.28351](http://arxiv.org/abs/2610.28351)|**[link](https://github.com/123n123/RayCo4D)|
+|**2026-10-20**|**Large Multimodal Models for Direct Robot Control: GPT-6 as a Beginning**|Zhihe Lu Team|[2610.28259](http://arxiv.org/abs/2610.28259)|**[link](https://github.com/6UOOON9/GPT-GEAR)|
 |**2026-10-20**|**SplatFlux: Feed-Forward 4D Gaussian Reconstruction and Generation from Video Latents**|Hui-Liang Shen Team|[2610.28257](http://arxiv.org/abs/2610.28257)|null|
 |**2026-10-20**|**Perceives but Doesn't Brake: A Perception-Action Binding Gap in Reasoning Driving VLAs**|Marco Pavone Team|[2610.28184](http://arxiv.org/abs/2610.28184)|null|
 |**2026-10-20**|**FIT-MAC: A Closed-Loop Multi-Agent Framework for Robust Vision-Language-Action Models**|Bin Hu Team|[2610.28109](http://arxiv.org/abs/2610.28109)|null|
@@ -678,7 +678,7 @@
 |**2026-10-19**|**PhantomTac: Hijacking Robotic Tactile Systems with Deploy-and-forget Tags**|Dongyao Chen Team|[2610.26174](http://arxiv.org/abs/2610.26174)|null|
 |**2026-10-19**|**A Matlab/Octave package for photometric stereo 3D reconstruction**|Giuseppe Rodriguez Team|[2610.26162](http://arxiv.org/abs/2610.26162)|null|
 |**2026-10-19**|**DeOverlay: A Benchmark and Source-Anchored Flow for Video Overlay Removal**|Xin Li Team|[2610.26081](http://arxiv.org/abs/2610.26081)|null|
-|**2026-10-19**|**OmniInteract: Towards Unified Whole-Body Interaction Control for Dual Humanoids**|Wei-Shi Zheng Team|[2610.26043](http://arxiv.org/abs/2610.26043)|null|
+|**2026-10-19**|**OmniInteract: Towards Unified Whole-Body Interaction Control for Dual Humanoids**|Wei-Shi Zheng Team|[2610.26043](http://arxiv.org/abs/2610.26043)|**[link](https://github.com/calvinyhli/omniinteract.github.io)|
 |**2026-10-19**|**PnP-CF: A Consensus Flow-Matching Solver for General Inverse Problems**|Magda Gregorova Team|[2610.26000](http://arxiv.org/abs/2610.26000)|null|
 |**2026-10-19**|**PaceVLA: Adaptive Temporal Action Quantization in Vision-Language-Action Models**|Jinwoo Shin Team|[2610.25961](http://arxiv.org/abs/2610.25961)|null|
 |**2026-10-19**|**HORIA: 4D Human and Object Reconstruction from a Monocular Video with Interaction-Aware Re-Rendering**|Kyoung Mu Lee Team|[2610.25960](http://arxiv.org/abs/2610.25960)|null|
@@ -865,7 +865,7 @@
 |**2026-10-05**|**When to Switch: Reliable Action-Chunk Extension for Vision-Language-Action Models**|Jeany Son Team|[2610.05719](http://arxiv.org/abs/2610.05719)|**[link](https://github.com/Seonghoon-Yu/RACE-VLA)|
 |**2026-10-05**|**From Pixels, Without Pre-training: Joint Generative and Self-Supervised Representation Learning in One Model**|Tianbao Yang Team|[2610.05711](http://arxiv.org/abs/2610.05711)|null|
 |**2026-10-05**|**Benchmarking Generative Trajectory Models for Active-Inference Control**|Andrea Matta Team|[2610.05692](http://arxiv.org/abs/2610.05692)|**[link](https://github.com/lyeeonardo/generative-trajectory-benchmark)**|
-|**2026-10-02**|**Less Decoder is More Encoder: Geometric Representation Learning from Novel View Synthesis**|Animesh Garg Team|[2610.03717](http://arxiv.org/abs/2610.03717)|null|
+|**2026-10-02**|**Less Decoder is More Encoder: Geometric Representation Learning from Novel View Synthesis**|Animesh Garg Team|[2610.03717](http://arxiv.org/abs/2610.03717)|**[link](https://github.com/pairlab/snap-nvs)|
 |**2026-10-02**|**FlowHMR: Physically Plausible Motion Capture from Video**|Linchao Bao Team|[2610.03691](http://arxiv.org/abs/2610.03691)|**[link](https://github.com/flowhmr/flowhmr)**|
 |**2026-10-02**|**Bridging Frontier Reasoning and Robot Execution: From Autonomous Demonstration Generation to Dense Language Supervision**|Prithviraj Ammanabrolu Team|[2610.03615](http://arxiv.org/abs/2610.03615)|null|
 |**2026-10-02**|**World Action Learning via Interaction-Centric Spectral Latent Guidance**|Song Guo Team|[2610.03607](http://arxiv.org/abs/2610.03607)|null|
@@ -890,21 +890,21 @@
 |**2026-10-01**|**Relative Transitions, Not Absolute Destinations: A Transfer-and-Ground Framework for Target-Trajectory-Free Human Mobility Generation**|Pengyang Wang Team|[2610.02033](http://arxiv.org/abs/2610.02033)|null|
 |**2026-10-01**|**CLoSeR: Closing the Loop for Long-Context Streaming Reconstruction**|Daniel Barath Team|[2610.01927](http://arxiv.org/abs/2610.01927)|**[link](https://github.com/MoyangLi00/CLoSeR)|
 |**2026-10-01**|**Robot Learning on Discrete Surfaces: Theory and Applications**|Matteo Saveriano Team|[2610.01910](http://arxiv.org/abs/2610.01910)|null|
-|**2026-10-01**|**Unsupervised Domain Adaptation for Enhanced Radiometer Image Precipitation Estimation using Conditional Flow Matching**|Cécile Mallet Team|[2610.01890](http://arxiv.org/abs/2610.01890)|null|
+|**2026-10-01**|**Unsupervised Domain Adaptation for Enhanced Radiometer Image Precipitation Estimation using Conditional Flow Matching**|Cécile Mallet Team|[2610.01890](http://arxiv.org/abs/2610.01890)|**[link](https://github.com/vic-ene/cfm-uda-pmw-rain)|
 |**2026-10-01**|**LiteReality-Agent: An Agentic System for Interactable 3D Indoor Scene Reconstruction**|Shangzhe Wu Team|[2610.01863](http://arxiv.org/abs/2610.01863)|**[link](https://github.com/LiteReality/LiteReality-Agent/)**|
-|**2026-10-01**|**FlashDexRetarget: Accelerating Dexterous Manipulation Data Generation through Multi-Motion Retargeting**|Hojoon Lee Team|[2610.01849](http://arxiv.org/abs/2610.01849)|null|
-|**2026-10-01**|**GenCOPE: Syn2Real Generalized Category-Level Object Pose Estimation for Robotic Picking**|Na Zhao Team|[2610.01758](http://arxiv.org/abs/2610.01758)|null|
+|**2026-10-01**|**FlashDexRetarget: Accelerating Dexterous Manipulation Data Generation through Multi-Motion Retargeting**|Hojoon Lee Team|[2610.01849](http://arxiv.org/abs/2610.01849)|**[link](https://github.com/Holiday-Robot/FlashDexRetarget)|
+|**2026-10-01**|**GenCOPE: Syn2Real Generalized Category-Level Object Pose Estimation for Robotic Picking**|Na Zhao Team|[2610.01758](http://arxiv.org/abs/2610.01758)|**[link](https://github.com/CNJianLiu/GenCOPE)|
 |**2026-10-01**|**3DROID: A Renderable 3D Gaussian Dataset with Measured Per-Scene Reliability**|Nojun Kwak Team|[2610.01744](http://arxiv.org/abs/2610.01744)|null|
-|**2026-10-01**|**World Motion Models: Flexible Sequence Modeling of SE(3) Trajectories**|Angjoo Kanazawa Team|[2610.01742](http://arxiv.org/abs/2610.01742)|null|
+|**2026-10-01**|**World Motion Models: Flexible Sequence Modeling of SE(3) Trajectories**|Angjoo Kanazawa Team|[2610.01742](http://arxiv.org/abs/2610.01742)|**[link](https://github.com/JiahuiLei/WorldMotionModels)|
 |**2026-10-01**|**ATI-VLA: Action-Centric Predictive Vision-Language-Action Models via Actionable Alignment Then Adaptive Injection**|Zitong Yu Team|[2610.01741](http://arxiv.org/abs/2610.01741)|null|
 |**2026-10-01**|**Learning a Resolution-Consistent Jacobian Field for Bio-Inspired Rigid-Soft Finger**|Zirong Luo Team|[2610.01668](http://arxiv.org/abs/2610.01668)|null|
 |**2026-10-01**|**pCoMole: Pareto-Constrained Molecule Editing with Discrete Flows**|Pranam Chatterjee Team|[2610.01663](http://arxiv.org/abs/2610.01663)|null|
 |**2026-10-01**|**Zero Flux: Flow-Based Comparison of High-Dimensional Discrete Distributions**|Taiji Suzuki Team|[2610.01472](http://arxiv.org/abs/2610.01472)|null|
 |**2026-10-01**|**Smoother Flow Matching via Contrastive Trajectory Repulsion**|Long Chen Team|[2610.01408](http://arxiv.org/abs/2610.01408)|null|
-|**2026-10-01**|**Is Success All You Need? Investigating the Impact of Input Perturbations on VLA Behaviour in Tabletop Manipulation Tasks**|Alessandro Suglia Team|[2610.01351](http://arxiv.org/abs/2610.01351)|null|
+|**2026-10-01**|**Is Success All You Need? Investigating the Impact of Input Perturbations on VLA Behaviour in Tabletop Manipulation Tasks**|Alessandro Suglia Team|[2610.01351](http://arxiv.org/abs/2610.01351)|**[link](https://github.com/esgi-research-group/vla-reliability)|
 |**2026-10-01**|**ProtoFlow: Prototype-Guided Flow Matching for Multivariate Time Series Forecasting**|Chunyan Miao Team|[2610.01320](http://arxiv.org/abs/2610.01320)|null|
-|**2026-10-01**|**EP-Flow: Disordered Crystal Structure Prediction without Site-Level Annotations**|Shifeng Jin Team|[2610.01315](http://arxiv.org/abs/2610.01315)|null|
-|**2026-10-01**|**ARROW: Arbitrary Reconstruction and Tracking of 4D Observations in the Wild**|Bastian Leibe Team|[2610.01314](http://arxiv.org/abs/2610.01314)|null|
+|**2026-10-01**|**EP-Flow: Disordered Crystal Structure Prediction without Site-Level Annotations**|Shifeng Jin Team|[2610.01315](http://arxiv.org/abs/2610.01315)|**[link](https://github.com/LongK-LQL/EP-Flow)|
+|**2026-10-01**|**ARROW: Arbitrary Reconstruction and Tracking of 4D Observations in the Wild**|Bastian Leibe Team|[2610.01314](http://arxiv.org/abs/2610.01314)|**[link](https://github.com/anonymous4682470/anonymous4682470.github.io)|
 |**2026-09-30**|**Multimodal Flow: Unified Flow Modeling of Language and Vision in Embedding Spaces**|Kai Yu Team|[2609.40362](http://arxiv.org/abs/2609.40362)|**[link](https://github.com/hustvl/Multimodal-Flow)**|
 |**2026-09-30**|**GLARE: Generating Listening Heads with Appropriate Reactions**|Zhaozheng Yin Team|[2609.40317](http://arxiv.org/abs/2609.40317)|**[link](https://github.com/lzk901372/glare)**|
 |**2026-09-30**|**Centralized Multi-UAV Exploration and 3D Reconstruction Using Single-UAV Planners**|Rodrigo Ventura Team|[2609.40208](http://arxiv.org/abs/2609.40208)|null|
@@ -1186,7 +1186,7 @@
 |**2026-11-18**|**DiWALI: Diffusion Policy Learning in World Models via Latent Action Inference from Human and Robot Play**|Abhinav Valada Team|[2611.24836](http://arxiv.org/abs/2611.24836)|null|
 |**2026-11-21**|**HandWorldBench: A Unified Benchmark for Hand-Centric World Models**|Zhibo Chen Team|[2611.24731](http://arxiv.org/abs/2611.24731)|null|
 |**2026-11-18**|**SHAPE: Discrete Supervision and Parallel Continuous Streams for Learning Dexterous Manipulation from Egocentric Human Data**|Zhijie Deng Team|[2611.24585](http://arxiv.org/abs/2611.24585)|null|
-|**2026-11-18**|**ART: Bridging the Embodiment Gap in 3D Human-to-Robot Affordance Transfer**|Yu Kang Team|[2611.24182](http://arxiv.org/abs/2611.24182)|null|
+|**2026-11-18**|**ART: Bridging the Embodiment Gap in 3D Human-to-Robot Affordance Transfer**|Yu Kang Team|[2611.24182](http://arxiv.org/abs/2611.24182)|**[link](https://github.com/Derek0907/ART)|
 |**2026-11-19**|**Ego2X: Contact-aware Transfer from Egocentric Human Data to Any Robot**|Zhicheng Wang Team|[2611.24138](http://arxiv.org/abs/2611.24138)|null|
 |**2026-11-18**|**3DTouch: A Tactile-aware VLA Model with 3D Geometric Relations for Dexterous Manipulation**|Yanyong Zhang Team|[2611.23961](http://arxiv.org/abs/2611.23961)|null|
 |**2026-11-18**|**HOForce: Motion and Force Reconstruction of Hand-Object Interaction Using a Single-View RGB-D Video**|Feng Xu Team|[2611.23871](http://arxiv.org/abs/2611.23871)|null|
