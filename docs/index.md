@@ -2,13 +2,31 @@
 layout: default
 ---
 
-## Updated on 2026.12.14
+## Updated on 2026.12.15
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## Manipulation
 
 | Publish Date | Title | Authors | arXiv | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-11**|**Visual Thought Action Model: Grounding Video Foundation Models for Generalizable Robot Manipulation**|Qian Wang Team|[2612.19032](http://arxiv.org/abs/2612.19032)|null|
+|**2026-12-11**|**There and Back Again: Higher-Order Bidirectional Consistency for Few-Step Flow Matching**|Alan C. Bovik Team|[2612.18933](http://arxiv.org/abs/2612.18933)|null|
+|**2026-12-11**|**WorldMemory: Unifying Recall and Prediction in World Action Models**|Dongbin Zhao Team|[2612.18403](http://arxiv.org/abs/2612.18403)|null|
+|**2026-12-11**|**Experimental Validation of a Hybrid Geometric Computed Torque Controller for a Quadrotor with an Attached 2-DOF Robot Manipulator**|Kimon P. Valavanis Team|[2612.18377](http://arxiv.org/abs/2612.18377)|null|
+|**2026-12-11**|**Not How Much, but Where: A Jump-Process Theory of Probability Redistribution and Convergence in Generative Models**|Jagannath Mondal Team|[2612.18355](http://arxiv.org/abs/2612.18355)|null|
+|**2026-12-11**|**RISC-3D: Reconstructing Interactive 3D Scenes from Real-World Captures**|Tong Qin Team|[2612.18343](http://arxiv.org/abs/2612.18343)|null|
+|**2026-12-11**|**DASH: Drifting Across SE(3) in a Single sHot**|Devesh kumar Jha Team|[2612.18276](http://arxiv.org/abs/2612.18276)|null|
+|**2026-12-11**|**ProtWorld: An Action-Conditioned World Model of Protein Molecular Dynamics**|Jong Chul Ye Team|[2612.18259](http://arxiv.org/abs/2612.18259)|null|
+|**2026-12-11**|**Design, Shape Sensing and Control of an AGF-Integrated Hybrid Robotic Cannula for Neurosurgery**|Shing Shin Cheng Team|[2612.18126](http://arxiv.org/abs/2612.18126)|null|
+|**2026-12-11**|**A Generalist via Latent Actions for Real-World Robot Manipulation**|Jungwoo Lee Team|[2612.18079](http://arxiv.org/abs/2612.18079)|null|
+|**2026-12-11**|**Learning Stable Visual Tokens for Predictive Robot Control**|Eun-Sol Kim Team|[2612.18040](http://arxiv.org/abs/2612.18040)|null|
+|**2026-12-11**|**3D-GIFs: 3D Gaussian Infrared Fields for Multisensory Scene Reconstruction**|Jinsun Park Team|[2612.18033](http://arxiv.org/abs/2612.18033)|null|
+|**2026-12-11**|**σ-Shift: Rethinking Flow Initialization for One-Step Action Generation in World-Action Models**|Kwang-Ting Cheng Team|[2612.18007](http://arxiv.org/abs/2612.18007)|null|
+|**2026-12-11**|**MCL-VLA: Multiple Choice Driving with Vision-Language-Action Models**|Eric Gaussier Team|[2612.17896](http://arxiv.org/abs/2612.17896)|null|
+|**2026-12-11**|**ReCaP: Resumable Code as Policy with On-Demand LLM Recovery**|Dinesh Bharadia Team|[2612.17848](http://arxiv.org/abs/2612.17848)|null|
+|**2026-12-10**|**NetVLA: Networked Vision-Language-Action Models for Coordinated Multi-Robot Manipulation**|Qiang Liu Team|[2612.17748](http://arxiv.org/abs/2612.17748)|null|
+|**2026-12-10**|**HArMo: Keypose-Guided Hand Articulated Motion Forecasting in Egocentric Views**|Christian Claudel Team|[2612.17691](http://arxiv.org/abs/2612.17691)|null|
+|**2026-12-10**|**Detecting memorization in jet generative models with neural scaling laws**|David Shih Team|[2612.17524](http://arxiv.org/abs/2612.17524)|null|
 |**2026-12-10**|**Code as Pixels: Language Model Programs for Better Image Diffusion**|Yue Wang Team|[2612.17346](http://arxiv.org/abs/2612.17346)|null|
 |**2026-12-10**|**Learning Acoustic Scene Decomposition**|Mingmin Zhao Team|[2612.17263](http://arxiv.org/abs/2612.17263)|null|
 |**2026-12-10**|**Which SDE Does Bridge Matching Learn from Time Series?**|Tim Jahn Team|[2612.17252](http://arxiv.org/abs/2612.17252)|null|
@@ -1103,6 +1121,9 @@ layout: default
 
 | Publish Date | Title | Authors | arXiv | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-11**|**DexGS: Learning Dynamic Dexterous Grasping via Large-Scale Reverse Trajectory Pre-Training**|Qian Liu Team|[2612.18062](http://arxiv.org/abs/2612.18062)|null|
+|**2026-12-11**|**Hide, Erase, or Replace? An Empirical Study of Cross-Gripper Policy Transfer**|Shuran Song Team|[2612.17795](http://arxiv.org/abs/2612.17795)|null|
+|**2026-12-10**|**Rethinking Exploration in Online RL with Diffusion-Based Robot Policies**|Cordelia Schmid Team|[2612.17766](http://arxiv.org/abs/2612.17766)|null|
 |**2026-12-10**|**Generative Action Synthesis: Inferring Robot Actions from Kinematic Demonstrations**|Zhenjia Xu Team|[2612.17334](http://arxiv.org/abs/2612.17334)|null|
 |**2026-12-10**|**UpMimic: Unified Physical Grounding of Heterogeneous Motion and Diverse Shapes in Human-Object Interaction**|Yuxuan Xue Team|[2612.17239](http://arxiv.org/abs/2612.17239)|null|
 |**2026-12-10**|**REVEAL: Agentic In-Hand Manipulation for Visual Exploration**|Renjing Xu Team|[2612.16866](http://arxiv.org/abs/2612.16866)|null|
