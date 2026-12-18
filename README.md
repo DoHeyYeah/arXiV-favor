@@ -1,4 +1,4 @@
-## Updated on 2026.12.17
+## Updated on 2026.12.18
 > Usage instructions: [here](./docs/README.md#usage)
 
 <details>
@@ -13,6 +13,26 @@
 
 |Publish Date|Title|Authors|arXiv|Code|
 |---|---|---|---|---|
+|**2026-12-16**|**MOSAIC: Benchmarking Late-Bound Robotic Manipulation**|Yue Wang Team|[2612.27226](http://arxiv.org/abs/2612.27226)|null|
+|**2026-12-16**|**SSUP3R: Geometric 3D Vision That Surpasses Its Supervision**|Maks Ovsjanikov Team|[2612.27153](http://arxiv.org/abs/2612.27153)|null|
+|**2026-12-16**|**Safety Handshakes: Bidirectional Assurances for Hierarchical Embodied Systems**|Marco Pavone Team|[2612.27056](http://arxiv.org/abs/2612.27056)|null|
+|**2026-12-16**|**What is NUT to Love? Tidal Deformations of Kerr-Taub-NUT Black Holes**|Miguel Prats Garrido Team|[2612.27024](http://arxiv.org/abs/2612.27024)|null|
+|**2026-12-16**|**Gauge Freedom as a Numerical Design Variable**|Christian L. Hines Team|[2612.26990](http://arxiv.org/abs/2612.26990)|null|
+|**2026-12-16**|**Ω-GS: Learned Directional Culling for 3D Gaussian Splatting**|Runpeng Wang Team|[2612.26984](http://arxiv.org/abs/2612.26984)|null|
+|**2026-12-16**|**EtherWM: Large Video Models for Minute-Long Robot World Modeling**|Changshui Zhang Team|[2612.26939](http://arxiv.org/abs/2612.26939)|null|
+|**2026-12-16**|**Knowing Is Not Acting: When Better Representations Fail to Improve Robot Control**|Shikui Tu Team|[2612.26909](http://arxiv.org/abs/2612.26909)|null|
+|**2026-12-16**|**GigaBrain-R0: Recursive Self-Improvement-Empowered Online RL for Precise Robotic Manipulation**|Zheng Zhu Team|[2612.26856](http://arxiv.org/abs/2612.26856)|**[link](https://github.com/open-gigaai/giga-brain-r0)**|
+|**2026-12-16**|**LORE: Streaming 3D Reconstruction with Local Recurrent Memory**|Joerg Stueckler Team|[2612.26849](http://arxiv.org/abs/2612.26849)|null|
+|**2026-12-16**|**High-Order Adaptive Inverse Optimal Safety Filters For Uncertain Robotic Manipulators**|Haoyong Yu Team|[2612.26747](http://arxiv.org/abs/2612.26747)|null|
+|**2026-12-16**|**Can Astra Guide a VLA to Solve RoboMME? A Self-Evolving Harness for Memory-Dependent Manipulation**|Guanbin Li Team|[2612.26742](http://arxiv.org/abs/2612.26742)|null|
+|**2026-12-16**|**Leaping Beyond the Teacher via Reinforced On-Policy Distillation for Robotic Manipulation**|Pheng-Ann Heng Team|[2612.26675](http://arxiv.org/abs/2612.26675)|null|
+|**2026-12-16**|**Panova 1.0: A Foundation Model for Panoramic Image Generation**|Jinrang Jia Team|[2612.26631](http://arxiv.org/abs/2612.26631)|null|
+|**2026-12-16**|**Legendre Flow Matching: Compact Generative Modeling of Irregular Time Series**|Massimiliano Ruocco Team|[2612.26460](http://arxiv.org/abs/2612.26460)|null|
+|**2026-12-16**|**FieldForge: A Pretraining and Post-Training Framework for Flow-Based Crystal Generation**|Chenlin Chai Team|[2612.26436](http://arxiv.org/abs/2612.26436)|null|
+|**2026-12-16**|**RoboRookie: Benchmarking Embodied Manipulation in Realistic Hidden-State Search Tasks**|Bo Zhao Team|[2612.26252](http://arxiv.org/abs/2612.26252)|null|
+|**2026-12-16**|**Iterating semi-discrete JKO steps by stochastic approximation**|Ziad Kobeissi Team|[2612.26235](http://arxiv.org/abs/2612.26235)|null|
+|**2026-12-16**|**APSNet: Adaptive Priority Safety Network for Safety-Critical Control with Multiple Constraints**|Xiao He Team|[2612.26229](http://arxiv.org/abs/2612.26229)|null|
+|**2026-12-16**|**InfraGen: Metric-Anchored and Morphology-Consistent Generative 3D Reconstruction of Roadside Infrastructure from Sparse Street-view Images**|Liying Wang Team|[2612.26194](http://arxiv.org/abs/2612.26194)|null|
 |**2026-12-15**|**Tour the World Using Internet Photos**|Jia-Bin Huang Team|[2612.25140](http://arxiv.org/abs/2612.25140)|null|
 |**2026-12-15**|**Data-driven Safety-critical Control under Additive Disturbances: Safety, Feasibility, and Stability**|Ricardo de Castro Team|[2612.25131](http://arxiv.org/abs/2612.25131)|null|
 |**2026-12-15**|**Reconstruct to Recognize: Geometric Pretraining as a Foundation for Visual Disambiguation**|Luc Oth Team|[2612.25124](http://arxiv.org/abs/2612.25124)|null|
@@ -1161,14 +1181,19 @@
 |**2026-09-17**|**LYRIC: Language-Driven Physics-Based Character Control for Contact-Rich Whole-Body Object Interaction**|Huaizu Jiang Team|[2609.19688](http://arxiv.org/abs/2609.19688)|null|
 |**2026-09-17**|**Towards High-DoF Dexterous Manipulation through VLA Post-Training**|Yide Liu Team|[2609.19666](http://arxiv.org/abs/2609.19666)|null|
 
-<p align=right>(<a href=#updated-on-20261217>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261218>back to top</a>)</p>
 
 ## Dexterous
 
 |Publish Date|Title|Authors|arXiv|Code|
 |---|---|---|---|---|
+|**2026-12-16**|**MonoCatch: Learning to Intercept and Secure Thrown Objects with a Dexterous Hand**|Renjing Xu Team|[2612.26945](http://arxiv.org/abs/2612.26945)|null|
+|**2026-12-16**|**TLS: Transitional Limit Surface Theory for Modeling Frictional Contact during Incipient Slip**|Yao Jiang Team|[2612.26550](http://arxiv.org/abs/2612.26550)|null|
+|**2026-12-16**|**Correct Me (Not): Effect of Robot Motion Predictability on Human Corrections**|Kim Baraka Team|[2612.26165](http://arxiv.org/abs/2612.26165)|null|
+|**2026-12-16**|**Web-VLA: Pretraining Generalist Vision-Language-Action Models on In-the-Wild Internet Videos**|Ruihai Wu Team|[2612.25745](http://arxiv.org/abs/2612.25745)|null|
+|**2026-12-15**|**RUABench: A Real-Time Dynamic Manipulation Benchmark for Robot-Use Agents**|Chao Yu Team|[2612.25287](http://arxiv.org/abs/2612.25287)|null|
 |**2026-12-15**|**Hierarchical Policy Learning for Dexterous Manipulation: Status and Future**|Weinan Zhang Team|[2612.24999](http://arxiv.org/abs/2612.24999)|null|
-|**2026-12-15**|**Grounding Dexterous World Action Models in Physical Representations**|Yunsong Zhou Team|[2612.24998](http://arxiv.org/abs/2612.24998)|null|
+|**2026-12-16**|**Grounding Dexterous World Action Models in Physical Representations**|Yunsong Zhou Team|[2612.24998](http://arxiv.org/abs/2612.24998)|null|
 |**2026-12-15**|**Object-Centric Tactile Sensing for Human-to-Robot Grasp Interaction**|Chenxi Xiao Team|[2612.24003](http://arxiv.org/abs/2612.24003)|null|
 |**2026-12-15**|**CR-Grasp: Dexterous Grasp Optimization via Differentiable Contact Refinement**|Shan Luo Team|[2612.23841](http://arxiv.org/abs/2612.23841)|null|
 |**2026-12-14**|**ImPress: Imitation Learning from VR Human Demonstrations via Contact Pressure-Guided Retargeting**|Jeffrey Ichnowski Team|[2612.22931](http://arxiv.org/abs/2612.22931)|null|
@@ -1180,7 +1205,7 @@
 |**2026-12-14**|**Mix and Match: Amplifying Human Demonstrations with Mixed-Embodiment Data**|Yuchen Cui Team|[2612.21253](http://arxiv.org/abs/2612.21253)|null|
 |**2026-12-13**|**AGenCode: Agents Synthesize Generalizable Low-Level Code Policies for Dexterous Manipulation and Humanoid Control**|Lin Shao Team|[2612.20951](http://arxiv.org/abs/2612.20951)|null|
 |**2026-12-12**|**Intent-Driven Shared Autonomy Enables In-Hand Manipulation in Dexterous Teleoperation**|Saleh Nabi Team|[2612.20185](http://arxiv.org/abs/2612.20185)|null|
-|**2026-12-12**|**Ego-MINT: Learning Generalist Manipulation Policies from Ego-Centric Human and Robot Data**|Cewu Lu Team|[2612.19892](http://arxiv.org/abs/2612.19892)|null|
+|**2026-12-16**|**Ego-MINT: Learning Generalist Manipulation Policies from Ego-Centric Human and Robot Data**|Panpan Cai Team|[2612.19892](http://arxiv.org/abs/2612.19892)|null|
 |**2026-12-12**|**Tabletop Benchmarks Hide the Gap: Evaluating Frontier LLMs on Real Humanoids and Dexterous Hands**|Yichen Zhu Team|[2612.19531](http://arxiv.org/abs/2612.19531)|null|
 |**2026-12-10**|**Human-Robot Collaboration Performance and Failure Taxonomy in Generative Visuomotor Models**|Zhao Han Team|[2612.19197](http://arxiv.org/abs/2612.19197)|null|
 |**2026-12-11**|**DexGS: Learning Dynamic Dexterous Grasping via Large-Scale Reverse Trajectory Pre-Training**|Qian Liu Team|[2612.18062](http://arxiv.org/abs/2612.18062)|null|
@@ -1441,5 +1466,5 @@
 |**2026-09-14**|**WLA $^3$ : World Latent Action Modeling for Semantics, Dynamics, and Kinematics**|Jiawei Li Team|[2609.15870](http://arxiv.org/abs/2609.15870)|null|
 |**2026-09-14**|**Bench2Dex: Benchmarking Visuo-Tactile Bimanual Dexterous Manipulation Across Dexterous Hands**|Junchi Yan Team|[2609.15726](http://arxiv.org/abs/2609.15726)|null|
 
-<p align=right>(<a href=#updated-on-20261217>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261218>back to top</a>)</p>
 
