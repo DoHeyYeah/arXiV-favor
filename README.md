@@ -1,4 +1,4 @@
-## Updated on 2026.12.21
+## Updated on 2026.12.22
 > Usage instructions: [here](./docs/README.md#usage)
 
 <details>
@@ -13,6 +13,26 @@
 
 |Publish Date|Title|Authors|arXiv|Code|
 |---|---|---|---|---|
+|**2026-12-18**|**Delta3R: Delta Memory for Streaming 3D Reconstruction**|Zhaoxiang Zhang Team|[2612.31363](http://arxiv.org/abs/2612.31363)|null|
+|**2026-12-18**|**AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning**|Xingang Pan Team|[2612.31345](http://arxiv.org/abs/2612.31345)|null|
+|**2026-12-18**|**ALP-FINEv1.0: Investigating kilometre-scale super-resolution for bias-corrected climate projections over Switzerland**|Tom Beucler Team|[2612.31163](http://arxiv.org/abs/2612.31163)|null|
+|**2026-12-18**|**GFC: Geometry-First Corruption for Generative Imitation Learning**|Xiaocong Li Team|[2612.31145](http://arxiv.org/abs/2612.31145)|null|
+|**2026-12-18**|**WFR-FM Revisited: Incorporating Pure Birth and Death Trajectories of Single Cells**|Tiejun Li Team|[2612.31067](http://arxiv.org/abs/2612.31067)|null|
+|**2026-12-18**|**Latent-Space Action Optimization under Implicit Constraints for Robotic Manipulation**|Eiichi Yoshida Team|[2612.30861](http://arxiv.org/abs/2612.30861)|null|
+|**2026-12-18**|**WorldMirror 3: Scalable Feed-Forward 3D Reconstruction with Geometry-Aware Sparse Attention**|Chunchao Guo Team|[2612.30758](http://arxiv.org/abs/2612.30758)|null|
+|**2026-12-18**|**A Bias-Variance Perspective on Diffusion Models and Flow Matching**|Rama Cont Team|[2612.30701](http://arxiv.org/abs/2612.30701)|null|
+|**2026-12-18**|**Flow-GRO: A Conditioned-Source Action Head for Flow-Matching Vision-Language-Action Models**|Ziwei Wang Team|[2612.30686](http://arxiv.org/abs/2612.30686)|null|
+|**2026-12-18**|**Do World-Action Models Need Dense World Context? Progressive Sparse Forcing for Action DiTs**|Jianping Wang Team|[2612.30683](http://arxiv.org/abs/2612.30683)|null|
+|**2026-12-18**|**PITA: Unified Multimodal Flow Modeling in Raw Pixel Space**|Xiaobo Xia Team|[2612.30448](http://arxiv.org/abs/2612.30448)|null|
+|**2026-12-18**|**Executable but Not Composable: Diagnosing Compositional Generalization Failures in Vision-Language-Action Models**|Weiran Xu Team|[2612.30380](http://arxiv.org/abs/2612.30380)|null|
+|**2026-12-18**|**Learning from Last-Mile Failures in Fine-Grained Robotic Manipulation**|Mike Zheng Shou Team|[2612.30370](http://arxiv.org/abs/2612.30370)|null|
+|**2026-12-18**|**Do 3D Molecular Samplers Need a Neural Network Output at Every Step?**|Bo Yan Team|[2612.30296](http://arxiv.org/abs/2612.30296)|null|
+|**2026-12-18**|**Vision-Language Reward Models Confuse Near-Misses with Successes in Robot Manipulation**|Aaron Zhang Team|[2612.30279](http://arxiv.org/abs/2612.30279)|**[link](https://github.com/Keviny2007/nearmiss)**|
+|**2026-12-18**|**CHARM: Benchmarking Capability-to-Harm Generalization in Generalist Robot Policies**|Xiaoyu Ji Team|[2612.30271](http://arxiv.org/abs/2612.30271)|null|
+|**2026-12-18**|**UniHand2Rob: Contact-Guided Cross-Morphology Latent Space for Unified Hand-to-Robot Dexterous Manipulation**|Ning An Team|[2612.30212](http://arxiv.org/abs/2612.30212)|null|
+|**2026-12-18**|**Dexterous In-Hand Reorientation via Proprioceptive World Action Model**|He Wang Team|[2612.30207](http://arxiv.org/abs/2612.30207)|null|
+|**2026-12-18**|**DexSkydive: Real-Time Computer-Use Agents Steer In-Hand Manipulation through a Curve Dynamics Model**|Shuicheng Yan Team|[2612.30130](http://arxiv.org/abs/2612.30130)|null|
+|**2026-12-18**|**RAESep: Shaping Latent Representations for Language-Queried Target Sound Extraction**|Xuelong Li Team|[2612.30088](http://arxiv.org/abs/2612.30088)|null|
 |**2026-12-17**|**RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking**|Pinar Yanardag Team|[2612.29448](http://arxiv.org/abs/2612.29448)|null|
 |**2026-12-17**|**MEO-WM: Multi-view Efficiency-Oriented World Model for Better Zero-Shot Robotic Planning**|Jieyu Lin Team|[2612.29441](http://arxiv.org/abs/2612.29441)|null|
 |**2026-12-17**|**What Your Policy Cannot See: Robot Data Curation via Observability Estimation**|Chelsea Finn Team|[2612.29411](http://arxiv.org/abs/2612.29411)|null|
@@ -1201,12 +1221,16 @@
 |**2026-09-17**|**LYRIC: Language-Driven Physics-Based Character Control for Contact-Rich Whole-Body Object Interaction**|Huaizu Jiang Team|[2609.19688](http://arxiv.org/abs/2609.19688)|null|
 |**2026-09-17**|**Towards High-DoF Dexterous Manipulation through VLA Post-Training**|Yide Liu Team|[2609.19666](http://arxiv.org/abs/2609.19666)|null|
 
-<p align=right>(<a href=#updated-on-20261221>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261222>back to top</a>)</p>
 
 ## Dexterous
 
 |Publish Date|Title|Authors|arXiv|Code|
 |---|---|---|---|---|
+|**2026-12-18**|**TacMimic: Tactile-Aware World Model Is All You Need for Dexterous Hand-Object Tracking Control**|Ye Shi Team|[2612.30622](http://arxiv.org/abs/2612.30622)|null|
+|**2026-12-18**|**Factored Q-Chunking**|Stephen James Team|[2612.30343](http://arxiv.org/abs/2612.30343)|null|
+|**2026-12-18**|**DexSkydive: Real-Time Computer-Use Agents Steer In-Hand Manipulation through a Curve Dynamics Model**|Shuicheng Yan Team|[2612.30130](http://arxiv.org/abs/2612.30130)|null|
+|**2026-12-18**|**InterHarness: Agentic Synthesis of Diverse Dexterous Humanoid Loco-Manipulation**|Lei Han Team|[2612.29980](http://arxiv.org/abs/2612.29980)|null|
 |**2026-12-17**|**WISP: Dexterous Manipulation Policies from Scratch via Weight Space Programming**|Dmitry Berenson Team|[2612.29333](http://arxiv.org/abs/2612.29333)|null|
 |**2026-12-17**|**RoboForcing: Streaming Action-Conditioned World Models across Embodiments**|Yangguang Li Team|[2612.28590](http://arxiv.org/abs/2612.28590)|null|
 |**2026-12-17**|**GrimoDex: How Far Can Robot-Use Agents Reach in Cross-Embodiment Dexterous Manipulation?**|Jianfei Yang Team|[2612.28344](http://arxiv.org/abs/2612.28344)|null|
@@ -1220,7 +1244,7 @@
 |**2026-12-16**|**Grounding Dexterous World Action Models in Physical Representations**|Yunsong Zhou Team|[2612.24998](http://arxiv.org/abs/2612.24998)|null|
 |**2026-12-15**|**Object-Centric Tactile Sensing for Human-to-Robot Grasp Interaction**|Chenxi Xiao Team|[2612.24003](http://arxiv.org/abs/2612.24003)|null|
 |**2026-12-17**|**CR-Grasp: Dexterous Grasp Optimization via Differentiable Contact Refinement**|Shan Luo Team|[2612.23841](http://arxiv.org/abs/2612.23841)|null|
-|**2026-12-14**|**ImPress: Imitation Learning from VR Human Demonstrations via Contact Pressure-Guided Retargeting**|Jeffrey Ichnowski Team|[2612.22931](http://arxiv.org/abs/2612.22931)|**[link](https://github.com/VR-ImPress/VR-ImPress.github.io)|
+|**2026-12-14**|**ImPress: Imitation Learning from VR Human Demonstrations via Contact Pressure-Guided Retargeting**|Jeffrey Ichnowski Team|[2612.22931](http://arxiv.org/abs/2612.22931)|null|
 |**2026-12-14**|**Agentic Controller Design from Quantitative and Natural-Language Feedback**|Dario Piga Team|[2612.22550](http://arxiv.org/abs/2612.22550)|**[link](https://github.com/my-rice/acta-agentic-control)**|
 |**2026-12-14**|**Trajectory and Variable Stiffness Generalization via Passivity-Preserving Dynamic Movement Primitives for Human-Robot Co-manipulation**|Costas S. Tzafestas Team|[2612.22309](http://arxiv.org/abs/2612.22309)|null|
 |**2026-12-14**|**CoMaR: Collecting Contact Map Representation for Cross-Embodiment Dexterous Manipulation**|Wenguang Wang Team|[2612.22294](http://arxiv.org/abs/2612.22294)|null|
@@ -1490,5 +1514,5 @@
 |**2026-09-14**|**WLA $^3$ : World Latent Action Modeling for Semantics, Dynamics, and Kinematics**|Jiawei Li Team|[2609.15870](http://arxiv.org/abs/2609.15870)|null|
 |**2026-09-14**|**Bench2Dex: Benchmarking Visuo-Tactile Bimanual Dexterous Manipulation Across Dexterous Hands**|Junchi Yan Team|[2609.15726](http://arxiv.org/abs/2609.15726)|null|
 
-<p align=right>(<a href=#updated-on-20261221>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261222>back to top</a>)</p>
 
