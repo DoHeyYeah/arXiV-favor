@@ -1,4 +1,4 @@
-## Updated on 2026.12.23
+## Updated on 2026.12.24
 > Usage instructions: [here](./docs/README.md#usage)
 
 <details>
@@ -13,6 +13,26 @@
 
 |Publish Date|Title|Authors|arXiv|Code|
 |---|---|---|---|---|
+|**2026-12-22**|**EgoUniVerse: Unified Egocentric World Modeling via Video-Like Embodied Representations**|Hanbyul Joo Team|[2612.37754](http://arxiv.org/abs/2612.37754)|null|
+|**2026-12-22**|**Personalized Flow Matching with Dual Preference Dynamics for Sequential Recommendation**|James Caverlee Team|[2612.37739](http://arxiv.org/abs/2612.37739)|null|
+|**2026-12-22**|**Camsistency: Consistent Multi-Trajectory Video Re-Rendering via Training-Free Attention Routing**|Sagie Benaim Team|[2612.37715](http://arxiv.org/abs/2612.37715)|null|
+|**2026-12-22**|**Out of View, Still in Motion: Dynamic Entity Re-entry in Video World Models**|Weijie Ma Team|[2612.37707](http://arxiv.org/abs/2612.37707)|null|
+|**2026-12-22**|**Keep-In-Touch (KIT): Preserving Task-Critical Contact in Humanoid Loco-Manipulation Using Generated Human Video**|Mac Schwager Team|[2612.37691](http://arxiv.org/abs/2612.37691)|null|
+|**2026-12-22**|**PipeKV: Low-Latency Inference for Flow-Matching Robot Policies via Progressive KV Refresh**|Zhiwei Feng Team|[2612.37657](http://arxiv.org/abs/2612.37657)|null|
+|**2026-12-22**|**Body-of-Thought: Benchmarking Agentic Programming with Whole-body Physical Reasoning**|Sebastian Scherer Team|[2612.37604](http://arxiv.org/abs/2612.37604)|null|
+|**2026-12-22**|**AnyEnhance2: Controlling Generative Freedom for Faithful and Universal Audio Restoration**|Zhizheng Wu Team|[2612.37562](http://arxiv.org/abs/2612.37562)|null|
+|**2026-12-22**|**Decouple to Plan, Recouple to Control: Long Horizon Goal Reaching using a World Model**|Pieter Simoens Team|[2612.37544](http://arxiv.org/abs/2612.37544)|null|
+|**2026-12-22**|**Roll-JEPA: Compressing the World Without Losing Control**|Peiguang Jing Team|[2612.37438](http://arxiv.org/abs/2612.37438)|null|
+|**2026-12-22**|**Distributed sequential simulation-based inference for massive black hole binaries**|Christoph Weniger Team|[2612.37416](http://arxiv.org/abs/2612.37416)|**[link](https://github.com/lisa-falcon/falcon-mbhb-sbi)**|
+|**2026-12-22**|**CARE3R: Contact-Aware Feed-Forward 3D Reconstruction for Surgical Endoscopy**|Hongliang Ren Team|[2612.37408](http://arxiv.org/abs/2612.37408)|null|
+|**2026-12-22**|**Self-Authenticating Diffusion Watermarking for Provenance Verification and Tamper Localization**|Bin Li Team|[2612.37383](http://arxiv.org/abs/2612.37383)|**[link](https://github.com/Map1eWu/SelfAuthDiffusion/)**|
+|**2026-12-22**|**Ego4Wrist: What the Wrist Sees from Egocentric Videos**|Jeffrey Ichnowski Team|[2612.37306](http://arxiv.org/abs/2612.37306)|null|
+|**2026-12-22**|**InfoGainVLA: Maximizing Visual Information Gain through Action Guided Multi-View Sparsification**|Shiyan Hu Team|[2612.37219](http://arxiv.org/abs/2612.37219)|null|
+|**2026-12-22**|**3D-Forensics: Spectral Detection of NeRF and 3D Gaussian Splatting Synthesis**|Sung-eui Yoon Team|[2612.37198](http://arxiv.org/abs/2612.37198)|null|
+|**2026-12-22**|**Robust3R: Degradation-Robust Feed-Forward 3D Reconstruction**|Lei Zhang Team|[2612.37177](http://arxiv.org/abs/2612.37177)|null|
+|**2026-12-22**|**Linker-IRIS: Imagined References for Interaction Synthesis**|Huaxia Xia Team|[2612.37123](http://arxiv.org/abs/2612.37123)|null|
+|**2026-12-22**|**Parallelizing Flows for One-Pass Action Generation**|Zhi Wang Team|[2612.37079](http://arxiv.org/abs/2612.37079)|null|
+|**2026-12-22**|**TouchICL: Efficient and Evolving Tactile In-Context Learning for Contact-Rich Robot Manipulation**|Weihao Yuan Team|[2612.37035](http://arxiv.org/abs/2612.37035)|null|
 |**2026-12-21**|**States Before Pixels: Large-scale Text-to-Video Generation in Representation Space**|Ziwei Liu Team|[2612.35523](http://arxiv.org/abs/2612.35523)|**[link](https://github.com/KlingAIResearch/WorldFlow)**|
 |**2026-12-21**|**DMap: Efficient Dense Matching and Bundle Adjustment for Accurate 3D Reconstruction**|Marc Pollefeys Team|[2612.35478](http://arxiv.org/abs/2612.35478)|null|
 |**2026-12-21**|**DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation**|Zetong Zhou Team|[2612.35449](http://arxiv.org/abs/2612.35449)|null|
@@ -1241,12 +1261,18 @@
 |**2026-09-17**|**LYRIC: Language-Driven Physics-Based Character Control for Contact-Rich Whole-Body Object Interaction**|Huaizu Jiang Team|[2609.19688](http://arxiv.org/abs/2609.19688)|null|
 |**2026-09-17**|**Towards High-DoF Dexterous Manipulation through VLA Post-Training**|Yide Liu Team|[2609.19666](http://arxiv.org/abs/2609.19666)|null|
 
-<p align=right>(<a href=#updated-on-20261223>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261224>back to top</a>)</p>
 
 ## Dexterous
 
 |Publish Date|Title|Authors|arXiv|Code|
 |---|---|---|---|---|
+|**2026-12-22**|**Keep-In-Touch (KIT): Preserving Task-Critical Contact in Humanoid Loco-Manipulation Using Generated Human Video**|Mac Schwager Team|[2612.37691](http://arxiv.org/abs/2612.37691)|null|
+|**2026-12-22**|**Linker-IRIS: Imagined References for Interaction Synthesis**|Huaxia Xia Team|[2612.37123](http://arxiv.org/abs/2612.37123)|null|
+|**2026-12-22**|**Touch-AoE: Joint Tactile and Geometric Modeling of Egocentric Hand Manipulation**|Kai Zhu Team|[2612.37032](http://arxiv.org/abs/2612.37032)|null|
+|**2026-12-22**|**Grasp2Use: Human-Guided Grasp Scoring for Reinforcement Learning in Functional Tool Manipulation**|Pengcheng Zhou Team|[2612.36388](http://arxiv.org/abs/2612.36388)|null|
+|**2026-12-22**|**MemSeek: Learning Whole-Body Search and Spatial-Memory Recall for Humanoid VLAs**|Sehoon Ha Team|[2612.36166](http://arxiv.org/abs/2612.36166)|null|
+|**2026-12-22**|**CHIME: Camera-Controllable Egocentric Interaction Generation via Dynamic Positional Warping**|Lin Gao Team|[2612.36132](http://arxiv.org/abs/2612.36132)|null|
 |**2026-12-21**|**DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation**|Zetong Zhou Team|[2612.35449](http://arxiv.org/abs/2612.35449)|null|
 |**2026-12-21**|**PianoSpline: Hardware-Grounded Receding-Horizon Spline Optimization for Bimanual Piano Playing with Dexterous Hands**|Wenguang Wang Team|[2612.34442](http://arxiv.org/abs/2612.34442)|null|
 |**2026-12-21**|**EmbodiGrade: Benchmarking Embodied Generalization from Lab Skills to Real-World Works**|Si Liu Team|[2612.34004](http://arxiv.org/abs/2612.34004)|null|
@@ -1542,5 +1568,5 @@
 |**2026-09-14**|**WLA $^3$ : World Latent Action Modeling for Semantics, Dynamics, and Kinematics**|Jiawei Li Team|[2609.15870](http://arxiv.org/abs/2609.15870)|null|
 |**2026-09-14**|**Bench2Dex: Benchmarking Visuo-Tactile Bimanual Dexterous Manipulation Across Dexterous Hands**|Junchi Yan Team|[2609.15726](http://arxiv.org/abs/2609.15726)|null|
 
-<p align=right>(<a href=#updated-on-20261223>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261224>back to top</a>)</p>
 
