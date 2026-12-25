@@ -1,4 +1,4 @@
-## Updated on 2026.12.24
+## Updated on 2026.12.25
 > Usage instructions: [here](./docs/README.md#usage)
 
 <details>
@@ -13,6 +13,26 @@
 
 |Publish Date|Title|Authors|arXiv|Code|
 |---|---|---|---|---|
+|**2026-12-23**|**Belief in Hand: Purely Tactile Object Reorientation from Unknown Initial Poses**|Berthold Bäuml Team|[2612.39744](http://arxiv.org/abs/2612.39744)|null|
+|**2026-12-23**|**TacSpace: Kinematic Hand-Cloud Querying with Spatial Tactile-Geometric Fusion for Contact-Rich Dexterous Manipulation**|Wenbo Ding Team|[2612.39639](http://arxiv.org/abs/2612.39639)|null|
+|**2026-12-23**|**Beyond Representation Collapse: How Action Learning Reshapes JEPA Features for Robot Manipulation**|Qiuguo Zhu Team|[2612.39328](http://arxiv.org/abs/2612.39328)|null|
+|**2026-12-23**|**Ego2Dex: Learning Dexterous Manipulation through Shared Human-Robot Hand Latents**|Zuxuan Wu Team|[2612.39252](http://arxiv.org/abs/2612.39252)|null|
+|**2026-12-23**|**Learning to Dynamically Ground Human Demonstrations for In-Context Robot Learning**|Yufeng Yue Team|[2612.39232](http://arxiv.org/abs/2612.39232)|null|
+|**2026-12-23**|**MARPLE: Large Language Models Are Scalable Robot Policy Learners**|Kai Chen Team|[2612.39169](http://arxiv.org/abs/2612.39169)|null|
+|**2026-12-23**|**Selection, Not Compression: Adaptive Context Management for Embodied Agents in Long-Horizon Manipulation**|Chao Yu Team|[2612.39037](http://arxiv.org/abs/2612.39037)|null|
+|**2026-12-23**|**Text-Only Self-Training for Arabic Dialect Speech Synthesis: Where an ASR Verifier Helps and Where It Cannot**|Rafet Sifa Team|[2612.38800](http://arxiv.org/abs/2612.38800)|null|
+|**2026-12-23**|**IFRoboEval: Compositional Evaluation of Fine-Grained Instruction Following in Robotic Manipulation**|Sheng Gao Team|[2612.38776](http://arxiv.org/abs/2612.38776)|null|
+|**2026-12-23**|**SNAP4D: Dual Surface and Appearance Representation for Online 4D Non-rigid Reconstruction from an RGB-D Camera**|Christian Theobalt Team|[2612.38768](http://arxiv.org/abs/2612.38768)|null|
+|**2026-12-23**|**LeanTTS: Compact Zero-Shot Text-to-Speech for Real-Time Streaming**|Pengyuan Zhang Team|[2612.38755](http://arxiv.org/abs/2612.38755)|null|
+|**2026-12-23**|**Predicting What Matters: Calibrated Action Risk for Accepting Latent Forecasts in Dynamic Robot Manipulation**|Mariana Isabel Cifuentes Robledo Team|[2612.38688](http://arxiv.org/abs/2612.38688)|null|
+|**2026-12-23**|**Agent-Guided Reinforcement Learning for Robot Policy Improvement**|Jose Barreiros Team|[2612.38679](http://arxiv.org/abs/2612.38679)|null|
+|**2026-12-23**|**Tau2Braak: MRI-Free Tau-PET Braak Staging via Discrete Flow Matching for Alzheimer's Disease**|Amir H. Goldan Team|[2612.38638](http://arxiv.org/abs/2612.38638)|null|
+|**2026-12-23**|**VOX: Language Models Speak in Waveforms**|Yanqing Liu Team|[2612.38633](http://arxiv.org/abs/2612.38633)|null|
+|**2026-12-23**|**RISE: Reconstructing Interactive 3D Scene from a Single Image**|Ruimao Zhang Team|[2612.38588](http://arxiv.org/abs/2612.38588)|null|
+|**2026-12-23**|**Trust Region Q-Adjoint Matching on Product Manifolds for Genarative Reinforcement Learning**|Zhiyong Chen Team|[2612.38580](http://arxiv.org/abs/2612.38580)|null|
+|**2026-12-23**|**Vector-Channel Modeling of PDL-Induced SNR in Coherent Optical Links: Exact Distributions and Moment Matching for MIMO Equalizers**|Vittorio Curri Team|[2612.38565](http://arxiv.org/abs/2612.38565)|null|
+|**2026-12-23**|**Probing Phase Transitions from Sparse Spin Configuration Data with Categorical Flow Matching**|Daw-Wei Wang Team|[2612.38525](http://arxiv.org/abs/2612.38525)|null|
+|**2026-12-23**|**GFMPFE: inferring supermassive black hole binary parameters from simulated space-based detector data with gaps**|Ziren Luo Team|[2612.38481](http://arxiv.org/abs/2612.38481)|null|
 |**2026-12-22**|**EgoUniVerse: Unified Egocentric World Modeling via Video-Like Embodied Representations**|Hanbyul Joo Team|[2612.37754](http://arxiv.org/abs/2612.37754)|null|
 |**2026-12-22**|**Personalized Flow Matching with Dual Preference Dynamics for Sequential Recommendation**|James Caverlee Team|[2612.37739](http://arxiv.org/abs/2612.37739)|null|
 |**2026-12-22**|**Camsistency: Consistent Multi-Trajectory Video Re-Rendering via Training-Free Attention Routing**|Sagie Benaim Team|[2612.37715](http://arxiv.org/abs/2612.37715)|null|
@@ -1261,12 +1281,16 @@
 |**2026-09-17**|**LYRIC: Language-Driven Physics-Based Character Control for Contact-Rich Whole-Body Object Interaction**|Huaizu Jiang Team|[2609.19688](http://arxiv.org/abs/2609.19688)|null|
 |**2026-09-17**|**Towards High-DoF Dexterous Manipulation through VLA Post-Training**|Yide Liu Team|[2609.19666](http://arxiv.org/abs/2609.19666)|null|
 
-<p align=right>(<a href=#updated-on-20261224>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261225>back to top</a>)</p>
 
 ## Dexterous
 
 |Publish Date|Title|Authors|arXiv|Code|
 |---|---|---|---|---|
+|**2026-12-23**|**Belief in Hand: Purely Tactile Object Reorientation from Unknown Initial Poses**|Berthold Bäuml Team|[2612.39744](http://arxiv.org/abs/2612.39744)|null|
+|**2026-12-23**|**FastWhirl: Accelerating and Stabilizing Policy Learning for In-Hand Manipulation**|Renjing Xu Team|[2612.39492](http://arxiv.org/abs/2612.39492)|null|
+|**2026-12-23**|**Learning to Dynamically Ground Human Demonstrations for In-Context Robot Learning**|Yufeng Yue Team|[2612.39232](http://arxiv.org/abs/2612.39232)|null|
+|**2026-12-23**|**CrossFunGrasp: Cross-Embodiment Functional Grasp Synthesis via Coordinated Optimization of Functional Contacts and Grasp Stability**|Zhiyuan Wu Team|[2612.38805](http://arxiv.org/abs/2612.38805)|null|
 |**2026-12-22**|**Keep-In-Touch (KIT): Preserving Task-Critical Contact in Humanoid Loco-Manipulation Using Generated Human Video**|Mac Schwager Team|[2612.37691](http://arxiv.org/abs/2612.37691)|null|
 |**2026-12-22**|**Linker-IRIS: Imagined References for Interaction Synthesis**|Huaxia Xia Team|[2612.37123](http://arxiv.org/abs/2612.37123)|null|
 |**2026-12-22**|**Touch-AoE: Joint Tactile and Geometric Modeling of Egocentric Hand Manipulation**|Kai Zhu Team|[2612.37032](http://arxiv.org/abs/2612.37032)|null|
@@ -1568,5 +1592,5 @@
 |**2026-09-14**|**WLA $^3$ : World Latent Action Modeling for Semantics, Dynamics, and Kinematics**|Jiawei Li Team|[2609.15870](http://arxiv.org/abs/2609.15870)|null|
 |**2026-09-14**|**Bench2Dex: Benchmarking Visuo-Tactile Bimanual Dexterous Manipulation Across Dexterous Hands**|Junchi Yan Team|[2609.15726](http://arxiv.org/abs/2609.15726)|null|
 
-<p align=right>(<a href=#updated-on-20261224>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261225>back to top</a>)</p>
 
