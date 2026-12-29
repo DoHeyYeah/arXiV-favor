@@ -1,4 +1,4 @@
-## Updated on 2026.12.28
+## Updated on 2026.12.29
 > Usage instructions: [here](./docs/README.md#usage)
 
 <details>
@@ -20,12 +20,12 @@
 |**2026-12-24**|**ProDigi: Towards Generalized Dexterous Manipulation with Agentic Policies**|Ankit Goyal Team|[2612.41434](http://arxiv.org/abs/2612.41434)|null|
 |**2026-12-24**|**Discriminative Flow Matching: A Teacher-Guided Feature Regularize**|Ayon Borthakur Team|[2612.41405](http://arxiv.org/abs/2612.41405)|null|
 |**2026-12-24**|**Leveraging Generative Uncertainty Modeling for Distributionally Robust Offline Reinforcement Learning**|Jianyi Yang Team|[2612.41298](http://arxiv.org/abs/2612.41298)|null|
-|**2026-12-24**|**WorldGPT: Geometry-Grounded Video Synthesis with Revisit Consistency and Input Fidelity**|Yanbin Hao Team|[2612.41293](http://arxiv.org/abs/2612.41293)|**[link](https://github.com/manmanTAT/worldgpt-site)|
+|**2026-12-24**|**WorldGPT: Geometry-Grounded Video Synthesis with Revisit Consistency and Input Fidelity**|Yanbin Hao Team|[2612.41293](http://arxiv.org/abs/2612.41293)|null|
 |**2026-12-24**|**COLD: Correcting Open-Loop Dexterous Trajectories from Reinforcement Learning with LLMs and Human Feedback**|Yunlong Dong Team|[2612.41132](http://arxiv.org/abs/2612.41132)|null|
 |**2026-12-24**|**AdaFF-SLAM: Dense Monocular SLAM with Adaptive Feed-forward Mapping**|Junxiang Pang Team|[2612.41073](http://arxiv.org/abs/2612.41073)|null|
 |**2026-12-24**|**PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models**|Lngel Kyo Team|[2612.41052](http://arxiv.org/abs/2612.41052)|null|
 |**2026-12-24**|**Correcting Stochastic Sampling in Coupled Flow Matching**|Yingzhen Zhang Team|[2612.40989](http://arxiv.org/abs/2612.40989)|null|
-|**2026-12-24**|**SIFT-4D: Learning Selective Transfer for Feed-forward 4D Reconstruction and Tracking in Real-world Videos**|Dan Xu Team|[2612.40950](http://arxiv.org/abs/2612.40950)|**[link](https://github.com/ZhengXunzhi/SIFT-4D)|
+|**2026-12-24**|**SIFT-4D: Learning Selective Transfer for Feed-forward 4D Reconstruction and Tracking in Real-world Videos**|Dan Xu Team|[2612.40950](http://arxiv.org/abs/2612.40950)|null|
 |**2026-12-24**|**SplatWorlds: Scaling Visual Environment Diversity with 3D Gaussian Splatting World Model for Generalizable Robot Manipulation**|Yang Li Team|[2612.40948](http://arxiv.org/abs/2612.40948)|null|
 |**2026-12-24**|**Gromov-Wasserstein Geometric Flow for Whole Slide Image Prognosis Prediction**|Yonghong He Team|[2612.40915](http://arxiv.org/abs/2612.40915)|null|
 |**2026-12-24**|**DexTrust: Learning Dexterous Manipulation from Noisy Hand-Object Estimates in Monocular Videos**|Yuan Liu Team|[2612.40788](http://arxiv.org/abs/2612.40788)|null|
@@ -1301,7 +1301,7 @@
 |**2026-09-17**|**LYRIC: Language-Driven Physics-Based Character Control for Contact-Rich Whole-Body Object Interaction**|Huaizu Jiang Team|[2609.19688](http://arxiv.org/abs/2609.19688)|null|
 |**2026-09-17**|**Towards High-DoF Dexterous Manipulation through VLA Post-Training**|Yide Liu Team|[2609.19666](http://arxiv.org/abs/2609.19666)|null|
 
-<p align=right>(<a href=#updated-on-20261228>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261229>back to top</a>)</p>
 
 ## Dexterous
 
@@ -1617,5 +1617,5 @@
 |**2026-09-14**|**WLA $^3$ : World Latent Action Modeling for Semantics, Dynamics, and Kinematics**|Jiawei Li Team|[2609.15870](http://arxiv.org/abs/2609.15870)|null|
 |**2026-09-14**|**Bench2Dex: Benchmarking Visuo-Tactile Bimanual Dexterous Manipulation Across Dexterous Hands**|Junchi Yan Team|[2609.15726](http://arxiv.org/abs/2609.15726)|null|
 
-<p align=right>(<a href=#updated-on-20261228>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261229>back to top</a>)</p>
 
