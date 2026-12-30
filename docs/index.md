@@ -2,13 +2,33 @@
 layout: default
 ---
 
-## Updated on 2026.12.29
+## Updated on 2026.12.30
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## Manipulation
 
 | Publish Date | Title | Authors | arXiv | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-28**|**Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation**|Yu-Chiang Frank Wang Team|[2612.45387](http://arxiv.org/abs/2612.45387)|null|
+|**2026-12-28**|**VAMANA4D: Compact 4D Gaussian Splatting from Casual Videos**|Jia-Bin Huang Team|[2612.45341](http://arxiv.org/abs/2612.45341)|null|
+|**2026-12-28**|**ABot-Sim 0: From Sim-Ready 3D Assets to Real-World Robotic Manipulation**|Ning Guo Team|[2612.45318](http://arxiv.org/abs/2612.45318)|null|
+|**2026-12-28**|**PHINN-2: Topology-Conditioned Probabilistic Forecasting of Geomagnetic Storm Recovery in Hourly Dst**|Soham Santra Team|[2612.45236](http://arxiv.org/abs/2612.45236)|**[link](https://github.com/jaybhaduri/PHINN-SW-2)**|
+|**2026-12-28**|**Tailrace: Severity-Conditioned Heavy-Tailed Flow Matching for Probabilistic Forecasting of Extreme Troughs in Sleep EEG**|Soham Santra Team|[2612.45194](http://arxiv.org/abs/2612.45194)|null|
+|**2026-12-28**|**Subsecond Structure from Motion: From Photos to Trained Gaussians in About One Second**|Zhengbo Zou Team|[2612.45186](http://arxiv.org/abs/2612.45186)|null|
+|**2026-12-28**|**SPARSE: Training-Free Splat Pruning And Merging with Ray and Spatial Error Bounds**|Daniel Cremers Team|[2612.45159](http://arxiv.org/abs/2612.45159)|null|
+|**2026-12-28**|**In-Space Servicer Reinforcement Learning Locomanipulation: Simulation Training and Ground Testing**|Carl Glen Henshaw Team|[2612.45080](http://arxiv.org/abs/2612.45080)|null|
+|**2026-12-28**|**T3ssera: Generative Low-Poly Semantic Scene Reconstruction from Images**|Eiichi Matsumoto Team|[2612.45052](http://arxiv.org/abs/2612.45052)|null|
+|**2026-12-28**|**Anchor-TDF: Coupling Temporal-Difference Flows through Discrete Occupancy**|Byoung-Tak Zhang Team|[2612.45045](http://arxiv.org/abs/2612.45045)|null|
+|**2026-12-28**|**AlphaBrain 2.0: A Brain-Inspired Embodied Foundation Model with Ultra-Long Memory and Safe Control**| AI2 Robotics XLab Team Team|[2612.45040](http://arxiv.org/abs/2612.45040)|null|
+|**2026-12-28**|**VLMotion: Geometry-Grounded Foundation-Model Planning for Training-Free Robotic Manipulation**|Shan Yu Team|[2612.44968](http://arxiv.org/abs/2612.44968)|null|
+|**2026-12-28**|**Spectral approximation and constrained sampling of equilibria in Zeitlin's model**|Domenic Petzinna Team|[2612.44813](http://arxiv.org/abs/2612.44813)|null|
+|**2026-12-28**|**GoodRUA: A Practical Recipe for Efficient Post-Training of Robot-Use Agents**|Xiangyu Xu Team|[2612.44628](http://arxiv.org/abs/2612.44628)|null|
+|**2026-12-28**|**RoboNCAP: Would Your Robot Brake for a Hand? Contact, Recovery and Indirect Risk in Robot Manipulation**|Hao Sun Team|[2612.44596](http://arxiv.org/abs/2612.44596)|null|
+|**2026-12-28**|**Structure over Appearance: Label-Efficient Pretraining for Neural Radiance Fields**|Yutaka Satoh Team|[2612.44466](http://arxiv.org/abs/2612.44466)|null|
+|**2026-12-28**|**Trajectory-Consistent Diffusion Policies for Offline Reinforcement Learning**|Ke Liu Team|[2612.44457](http://arxiv.org/abs/2612.44457)|**[link](https://github.com/yichaofu/TCR-Diffusion)**|
+|**2026-12-28**|**ACA: Adaptive Action Chunking for Efficient Vision-Language-Action Asynchronous Inference**|Fengyu Yang Team|[2612.44403](http://arxiv.org/abs/2612.44403)|null|
+|**2026-12-28**|**Mochi 2: Scaling Next-Frame Prediction for Generalist Robot Intelligence**| Genmo Team Team|[2612.44398](http://arxiv.org/abs/2612.44398)|null|
+|**2026-12-28**|**Collaborative Human-Robot Manipulation for Composite Layup Applications**|John Wen Team|[2612.44311](http://arxiv.org/abs/2612.44311)|null|
 |**2026-12-24**|**One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction**|Xiang Bai Team|[2612.41456](http://arxiv.org/abs/2612.41456)|**[link](https://github.com/H-EmbodVis/Uspace)**|
 |**2026-12-24**|**WAM Beats VLA on Most Tasks in a Controlled Comparison**|Weihao Yu Team|[2612.41454](http://arxiv.org/abs/2612.41454)|**[link](https://github.com/iPPLab/WAM-vs-VLA)**|
 |**2026-12-24**|**RGBX-SR: RGB-Guided Intrinsic Super-Resolution**|Jae Shin Yoon Team|[2612.41449](http://arxiv.org/abs/2612.41449)|null|
@@ -1301,6 +1321,10 @@ layout: default
 
 | Publish Date | Title | Authors | arXiv | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-28**|**HERON-E0: Scaling Unified Skill Learning for Humanoid Loco-Manipulation**|Chen Yu Team|[2612.44790](http://arxiv.org/abs/2612.44790)|null|
+|**2026-12-28**|**Mochi 2: Scaling Next-Frame Prediction for Generalist Robot Intelligence**| Genmo Team Team|[2612.44398](http://arxiv.org/abs/2612.44398)|null|
+|**2026-12-28**|**Unifying Fingertip Motion and Joint Posture for Dexterous Hand Retargeting**|Sungjoon Choi Team|[2612.44305](http://arxiv.org/abs/2612.44305)|null|
+|**2026-12-26**|**Bringing $π_{0.5}$ to 60 Hz: Real-Time Inference for Dynamic Dexterous Manipulation**|Yide Liu Team|[2612.42549](http://arxiv.org/abs/2612.42549)|null|
 |**2026-12-24**|**DexTrust: Learning Dexterous Manipulation from Noisy Hand-Object Estimates in Monocular Videos**|Yuan Liu Team|[2612.40788](http://arxiv.org/abs/2612.40788)|null|
 |**2026-12-24**|**A 28nm Tactile-to-Control Processor Enabling 4.6-ms, 1.4-mJ/Loop Agile Reaction for Scalable Dexterous-Hand Sensing**|Hongyang Jia Team|[2612.40755](http://arxiv.org/abs/2612.40755)|null|
 |**2026-12-24**|**RoboHEARD: An Audio-Visual Dataset for Multi-Speaker Speech Recognition in Real-World Human-Robot Interaction**|Ming Li Team|[2612.40614](http://arxiv.org/abs/2612.40614)|null|
@@ -1311,7 +1335,7 @@ layout: default
 |**2026-12-23**|**Learning to Dynamically Ground Human Demonstrations for In-Context Robot Learning**|Yufeng Yue Team|[2612.39232](http://arxiv.org/abs/2612.39232)|null|
 |**2026-12-23**|**CrossFunGrasp: Cross-Embodiment Functional Grasp Synthesis via Coordinated Optimization of Functional Contacts and Grasp Stability**|Zhiyuan Wu Team|[2612.38805](http://arxiv.org/abs/2612.38805)|null|
 |**2026-12-22**|**Keep-In-Touch (KIT): Preserving Task-Critical Contact in Humanoid Loco-Manipulation Using Generated Human Video**|Mac Schwager Team|[2612.37691](http://arxiv.org/abs/2612.37691)|null|
-|**2026-12-22**|**Linker-IRIS: Imagined References for Interaction Synthesis**|Huaxia Xia Team|[2612.37123](http://arxiv.org/abs/2612.37123)|null|
+|**2026-12-26**|**Linker-DREAM: Drafted Reference keyframes for Embodied Action Mapping**|Huaxia Xia Team|[2612.37123](http://arxiv.org/abs/2612.37123)|null|
 |**2026-12-24**|**Touch-AoE: Joint Tactile and Geometric Modeling of Egocentric Hand Manipulation**|Kai Zhu Team|[2612.37032](http://arxiv.org/abs/2612.37032)|null|
 |**2026-12-22**|**Grasp2Use: Human-Guided Grasp Scoring for Reinforcement Learning in Functional Tool Manipulation**|Pengcheng Zhou Team|[2612.36388](http://arxiv.org/abs/2612.36388)|null|
 |**2026-12-22**|**MemSeek: Learning Whole-Body Search and Spatial-Memory Recall for Humanoid VLAs**|Sehoon Ha Team|[2612.36166](http://arxiv.org/abs/2612.36166)|null|
