@@ -1,4 +1,4 @@
-## Updated on 2026.12.30
+## Updated on 2026.12.31
 > Usage instructions: [here](./docs/README.md#usage)
 
 <details>
@@ -13,6 +13,26 @@
 
 |Publish Date|Title|Authors|arXiv|Code|
 |---|---|---|---|---|
+|**2026-12-29**|**Which Interventions Leave the Training Set? Guidance and Composition in Exact Conditional Flow Matching**|Minh-Hieu Duong Team|[2612.47173](http://arxiv.org/abs/2612.47173)|**[link](https://github.com/KhoiTrant68/cfm-collapse)**|
+|**2026-12-29**|**4D Reconstruction of Badminton Rallies from Monocular Video through Impact and Swing Dynamics**|Ji Wu Team|[2612.47094](http://arxiv.org/abs/2612.47094)|null|
+|**2026-12-29**|**Unlocking reliable dexterous manipulation from real-world online learning through a soft hand**|Guoying Gu Team|[2612.47051](http://arxiv.org/abs/2612.47051)|null|
+|**2026-12-29**|**ReCAST-WAM: Rethinking Conditioning and Supervision Targets for Robust World-Action Modeling**|Guangrun Wang Team|[2612.46953](http://arxiv.org/abs/2612.46953)|null|
+|**2026-12-29**|**CompWorld: Compositional Action Control for Video World Models**|Xihui Liu Team|[2612.46951](http://arxiv.org/abs/2612.46951)|null|
+|**2026-12-29**|**RoboX: Scaffolding End-to-End Training for Robot Manipulation Agents**|Siheng Chen Team|[2612.46910](http://arxiv.org/abs/2612.46910)|null|
+|**2026-12-29**|**DuoFrame: Steering Vision-Language-Action Models Towards Robust Spatial Grounding**|Yu Yin Team|[2612.46521](http://arxiv.org/abs/2612.46521)|null|
+|**2026-12-29**|**OGFlow: Observation-Guided Flow Matching for Fine-Grained Geometric Facial Editing**|Mohit Mendiratta Team|[2612.46507](http://arxiv.org/abs/2612.46507)|null|
+|**2026-12-29**|**Query-Based Flow Matching for Text-Guided Crowd Velocity Field Generation**|Julien Pettre Team|[2612.46439](http://arxiv.org/abs/2612.46439)|null|
+|**2026-12-29**|**EpiFlow: Preference-Aligned Discrete Flow Matching for Target-Conditioned Epitope Design**|Yang Yang Team|[2612.46350](http://arxiv.org/abs/2612.46350)|null|
+|**2026-12-29**|**HandVista: Scaling and Diversifying 3D Hand Pose Data through Rendering-Conditioned Image Generation**|Chao Ma Team|[2612.46295](http://arxiv.org/abs/2612.46295)|null|
+|**2026-12-29**|**Code-Guided Policy Learning**|Hongyang Du Team|[2612.46251](http://arxiv.org/abs/2612.46251)|null|
+|**2026-12-29**|**PASAR-3D: Skeleton-Guided Part-Level Reconstruction of Road Furniture from a Single Image**|Yaxuan Wei Team|[2612.46247](http://arxiv.org/abs/2612.46247)|null|
+|**2026-12-29**|**RoBOReL: Bayes Optimal Offline Meta Reinforcement Learning for Robotic Manipulation**|Aviv Tamar Team|[2612.46184](http://arxiv.org/abs/2612.46184)|null|
+|**2026-12-29**|**Extra Dimensions, Simpler Flows: Accelerating Flow Matching Training with Pretrained Visual Representations**|Hongyuan Zhang Team|[2612.46178](http://arxiv.org/abs/2612.46178)|null|
+|**2026-12-29**|**On Relational Contact Grounding for Visual Robotic Manipulation from Play**|Robby T. Tan Team|[2612.46151](http://arxiv.org/abs/2612.46151)|null|
+|**2026-12-29**|**Separating Look-Alike Places and Aligning Revisits in Feed-Forward 3D Reconstruction**|Yao Zhu Team|[2612.46116](http://arxiv.org/abs/2612.46116)|null|
+|**2026-12-29**|**V2W: Vision-Guided Precision Dexterous Manipulation via Weight-Space Programming**|Cheng Cheng Team|[2612.46069](http://arxiv.org/abs/2612.46069)|null|
+|**2026-12-29**|**TCR-ARM: Tactile Context Representation and Action Refinement for Contact-Rich Robotic Manipulation**|Daolin Ma Team|[2612.46047](http://arxiv.org/abs/2612.46047)|null|
+|**2026-12-29**|**ActRehearse: Training-Free Robot Manipulation Video Generation via Simulated Action Replay**|Yu Li Team|[2612.45857](http://arxiv.org/abs/2612.45857)|null|
 |**2026-12-28**|**Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation**|Yu-Chiang Frank Wang Team|[2612.45387](http://arxiv.org/abs/2612.45387)|null|
 |**2026-12-28**|**VAMANA4D: Compact 4D Gaussian Splatting from Casual Videos**|Jia-Bin Huang Team|[2612.45341](http://arxiv.org/abs/2612.45341)|null|
 |**2026-12-28**|**ABot-Sim 0: From Sim-Ready 3D Assets to Real-World Robotic Manipulation**|Ning Guo Team|[2612.45318](http://arxiv.org/abs/2612.45318)|null|
@@ -1321,12 +1341,15 @@
 |**2026-09-17**|**LYRIC: Language-Driven Physics-Based Character Control for Contact-Rich Whole-Body Object Interaction**|Huaizu Jiang Team|[2609.19688](http://arxiv.org/abs/2609.19688)|null|
 |**2026-09-17**|**Towards High-DoF Dexterous Manipulation through VLA Post-Training**|Yide Liu Team|[2609.19666](http://arxiv.org/abs/2609.19666)|null|
 
-<p align=right>(<a href=#updated-on-20261230>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261231>back to top</a>)</p>
 
 ## Dexterous
 
 |Publish Date|Title|Authors|arXiv|Code|
 |---|---|---|---|---|
+|**2026-12-29**|**Energy-based modelling of a coupled tendon-driven robot finger with locking friction: identification from built-in sensors and prediction of contact behaviour on the Shadow Dexterous Hand**|Shahpour Alirezaee Team|[2612.46347](http://arxiv.org/abs/2612.46347)|null|
+|**2026-12-29**|**One Action Protocol for All Robots**|Zhipeng Zhang Team|[2612.45982](http://arxiv.org/abs/2612.45982)|null|
+|**2026-12-29**|**LongcheerVLA-1: Gaze-Regularized Cross-Tower Conditioning for Vision-Language-Action Pretraining**|Lihui Cheng Team|[2612.45830](http://arxiv.org/abs/2612.45830)|null|
 |**2026-12-28**|**HERON-E0: Scaling Unified Skill Learning for Humanoid Loco-Manipulation**|Chen Yu Team|[2612.44790](http://arxiv.org/abs/2612.44790)|null|
 |**2026-12-28**|**Mochi 2: Scaling Next-Frame Prediction for Generalist Robot Intelligence**| Genmo Team Team|[2612.44398](http://arxiv.org/abs/2612.44398)|null|
 |**2026-12-28**|**Unifying Fingertip Motion and Joint Posture for Dexterous Hand Retargeting**|Sungjoon Choi Team|[2612.44305](http://arxiv.org/abs/2612.44305)|null|
@@ -1641,5 +1664,5 @@
 |**2026-09-14**|**WLA $^3$ : World Latent Action Modeling for Semantics, Dynamics, and Kinematics**|Jiawei Li Team|[2609.15870](http://arxiv.org/abs/2609.15870)|null|
 |**2026-09-14**|**Bench2Dex: Benchmarking Visuo-Tactile Bimanual Dexterous Manipulation Across Dexterous Hands**|Junchi Yan Team|[2609.15726](http://arxiv.org/abs/2609.15726)|null|
 
-<p align=right>(<a href=#updated-on-20261230>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261231>back to top</a>)</p>
 
