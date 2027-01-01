@@ -2,13 +2,33 @@
 layout: default
 ---
 
-## Updated on 2026.12.31
+## Updated on 2027.01.01
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## Manipulation
 
 | Publish Date | Title | Authors | arXiv | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-30**|**Weight-Space 3D Object Localization on Real-World NeRFs**|Olaf Hellwich Team|[2612.49149](http://arxiv.org/abs/2612.49149)|null|
+|**2026-12-30**|**GraphSim: A Library for GNN-based Rigid-Body Physics Prediction**|Martin Atzmueller Team|[2612.49119](http://arxiv.org/abs/2612.49119)|null|
+|**2026-12-30**|**A Unified 3D Generation Model for the Agent Era**|Jiaolong Yang Team|[2612.49085](http://arxiv.org/abs/2612.49085)|null|
+|**2026-12-30**|**Image Generation Is Not Pixel Reconstruction**|Chee Seng Chan Team|[2612.49053](http://arxiv.org/abs/2612.49053)|null|
+|**2026-12-30**|**Dual-Sim: Interlocked Physical-Generative World Simulator for Robotic Manipulation**|Shuicheng Yan Team|[2612.48815](http://arxiv.org/abs/2612.48815)|null|
+|**2026-12-30**|**Prompt Response of Kerr Black Holes from Branch Cuts of the Retarded Green's Function**|Hayato Motohashi Team|[2612.48761](http://arxiv.org/abs/2612.48761)|null|
+|**2026-12-30**|**VisionCoder: Reinforcing Physical Understanding by Reconstructing the World as Executable Code**|Xiao He Team|[2612.48731](http://arxiv.org/abs/2612.48731)|null|
+|**2026-12-30**|**MEMI: Reverse-Engineering What Robots Should Remember**|Yuejiang Liu Team|[2612.48606](http://arxiv.org/abs/2612.48606)|null|
+|**2026-12-30**|**VGGSaT: Learning Pose and Geometry in Orbit**|Fei Xing Team|[2612.48477](http://arxiv.org/abs/2612.48477)|null|
+|**2026-12-30**|**When the Robot's Eye is Captured: Diagnosing and Suppressing Object-Anchored Visual Shortcuts in Deployed Robot Foundation Models**|Jingkuan Song Team|[2612.48454](http://arxiv.org/abs/2612.48454)|null|
+|**2026-12-30**|**FlowMentor: A Generative Critic for RL and On-Policy Distillation in Text-to-Image Generation**|Cordelia Schmid Team|[2612.48368](http://arxiv.org/abs/2612.48368)|null|
+|**2026-12-30**|**Force-guided flow matching unlocks transition-state kinetics for heterogeneous catalyst discovery**|Xiaonan Wang Team|[2612.48191](http://arxiv.org/abs/2612.48191)|null|
+|**2026-12-30**|**Probabilistic daily forecasting of field-scale corn EVI2 trajectories with conditional flow matching**|Zhou Zhang Team|[2612.48177](http://arxiv.org/abs/2612.48177)|null|
+|**2026-12-30**|**Impact of coarse-graining operators on generative perfect-prognosis statistical downscaling**|Hiba Omrani Team|[2612.48169](http://arxiv.org/abs/2612.48169)|null|
+|**2026-12-30**|**Roadside-Aided Drift Correction for Streaming Visual Reconstruction**|Weisong Wen Team|[2612.48154](http://arxiv.org/abs/2612.48154)|null|
+|**2026-12-30**|**PHOIR: Point-Based Hand-Object Interaction Reconstruction in World Space from Egocentric Videos**|Hao Zhu Team|[2612.48124](http://arxiv.org/abs/2612.48124)|null|
+|**2026-12-30**|**Keep the Detail, Leave the Light: RGB-NIR Fusion for Depth at Night and under Overexposure**|Guoyu Lu Team|[2612.48091](http://arxiv.org/abs/2612.48091)|**[link](https://github.com/Darhan7/LaminaFuse)**|
+|**2026-12-30**|**Multi-Light Relightable Gaussian Splatting with Phong Reflectance from in-the-wild images**|Ching-Chun Huang Team|[2612.47945](http://arxiv.org/abs/2612.47945)|null|
+|**2026-12-30**|**PreMo: Decoding Motion Trajectory from Frozen Vision Language Models for Robot Manipulation**|Huan Zhang Team|[2612.47921](http://arxiv.org/abs/2612.47921)|null|
+|**2026-12-30**|**TOWER: A Physically Grounded Benchmark for Contact-Rich, Long-Horizon Bimanual Manipulation**|Shanghang Zhang Team|[2612.47800](http://arxiv.org/abs/2612.47800)|null|
 |**2026-12-29**|**Which Interventions Leave the Training Set? Guidance and Composition in Exact Conditional Flow Matching**|Minh-Hieu Duong Team|[2612.47173](http://arxiv.org/abs/2612.47173)|**[link](https://github.com/KhoiTrant68/cfm-collapse)**|
 |**2026-12-29**|**4D Reconstruction of Badminton Rallies from Monocular Video through Impact and Swing Dynamics**|Ji Wu Team|[2612.47094](http://arxiv.org/abs/2612.47094)|null|
 |**2026-12-29**|**Unlocking reliable dexterous manipulation from real-world online learning through a soft hand**|Guoying Gu Team|[2612.47051](http://arxiv.org/abs/2612.47051)|null|
@@ -1341,11 +1361,13 @@ layout: default
 
 | Publish Date | Title | Authors | arXiv | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-30**|**ICLDuo: Dual-System Robotic In-Context Learning via Human-to-Robot Video Translation**|Si Liu Team|[2612.48670](http://arxiv.org/abs/2612.48670)|null|
+|**2026-12-30**|**WeaveWAM: Weaving Public Human and Robotic Data into a Causal World Action Model**|Yangguang Li Team|[2612.48085](http://arxiv.org/abs/2612.48085)|null|
 |**2026-12-29**|**Energy-based modelling of a coupled tendon-driven robot finger with locking friction: identification from built-in sensors and prediction of contact behaviour on the Shadow Dexterous Hand**|Shahpour Alirezaee Team|[2612.46347](http://arxiv.org/abs/2612.46347)|null|
 |**2026-12-29**|**One Action Protocol for All Robots**|Zhipeng Zhang Team|[2612.45982](http://arxiv.org/abs/2612.45982)|null|
 |**2026-12-29**|**LongcheerVLA-1: Gaze-Regularized Cross-Tower Conditioning for Vision-Language-Action Pretraining**|Lihui Cheng Team|[2612.45830](http://arxiv.org/abs/2612.45830)|null|
-|**2026-12-28**|**HERON-E0: Scaling Unified Skill Learning for Humanoid Loco-Manipulation**|Chen Yu Team|[2612.44790](http://arxiv.org/abs/2612.44790)|null|
-|**2026-12-28**|**Mochi 2: Scaling Next-Frame Prediction for Generalist Robot Intelligence**| Genmo Team Team|[2612.44398](http://arxiv.org/abs/2612.44398)|null|
+|**2026-12-30**|**HERON-E0: Scaling Unified Skill Learning for Humanoid Loco-Manipulation**|Chen Yu Team|[2612.44790](http://arxiv.org/abs/2612.44790)|null|
+|**2026-12-30**|**Mochi 2: Scaling Next-Frame Prediction for Generalist Robot Intelligence**| Genmo Team Team|[2612.44398](http://arxiv.org/abs/2612.44398)|null|
 |**2026-12-28**|**Unifying Fingertip Motion and Joint Posture for Dexterous Hand Retargeting**|Sungjoon Choi Team|[2612.44305](http://arxiv.org/abs/2612.44305)|null|
 |**2026-12-26**|**Bringing $π_{0.5}$ to 60 Hz: Real-Time Inference for Dynamic Dexterous Manipulation**|Yide Liu Team|[2612.42549](http://arxiv.org/abs/2612.42549)|null|
 |**2026-12-24**|**DexTrust: Learning Dexterous Manipulation from Noisy Hand-Object Estimates in Monocular Videos**|Yuan Liu Team|[2612.40788](http://arxiv.org/abs/2612.40788)|null|
