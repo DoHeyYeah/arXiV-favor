@@ -1,4 +1,4 @@
-## Updated on 2027.01.01
+## Updated on 2027.01.02
 > Usage instructions: [here](./docs/README.md#usage)
 
 <details>
@@ -13,6 +13,26 @@
 
 |Publish Date|Title|Authors|arXiv|Code|
 |---|---|---|---|---|
+|**2026-12-31**|**WorldRW: Consistent Long-Range World Generation by Learning to Read and Write an Online 3D Gaussian Scene**|Yu-Xiong Wang Team|[2612.51197](http://arxiv.org/abs/2612.51197)|null|
+|**2026-12-31**|**Impact of Attack-Contaminated Traffic History on Unsupervised IoT Intrusion Detection**|Hai-Chau Le Team|[2612.50930](http://arxiv.org/abs/2612.50930)|null|
+|**2026-12-31**|**Revisiting spherical SIFT**|Kei Ishikawa Team|[2612.50864](http://arxiv.org/abs/2612.50864)|**[link](https://github.com/kstoneriv3/spherical-sift)**|
+|**2026-12-31**|**PolarFlow: World-Guided Reinforcement Learning via Attraction and Repulsion for One-Step Driving Policies**|Guofa Li Team|[2612.50734](http://arxiv.org/abs/2612.50734)|null|
+|**2026-12-31**|**PoseAdapt: Pose-Conditioned Action Policy Learning with Test-Time Adaptation for Robotic Manipulation**|Na Zhao Team|[2612.50682](http://arxiv.org/abs/2612.50682)|null|
+|**2026-12-31**|**TaskJev: Streaming Execution Monitoring for Hierarchical Robotic Agents**|Yi Wang Team|[2612.50648](http://arxiv.org/abs/2612.50648)|null|
+|**2026-12-31**|**Where to Focus Matters: Cubic Unfolding Interaction for Efficient Semi-Dense Feature Matching**|Jikai Wang Team|[2612.50547](http://arxiv.org/abs/2612.50547)|null|
+|**2026-12-31**|**FlowTether: Online Policy Distillation for Flow-Matching Vision-Language-Action Models under Nested Drift**|Jingliang Gu Team|[2612.50536](http://arxiv.org/abs/2612.50536)|null|
+|**2026-12-31**|**When Does Flow Matching Identify the Coupling?**|Xiaoxin Zheng Team|[2612.50449](http://arxiv.org/abs/2612.50449)|null|
+|**2026-12-31**|**Decoupling Time and State: Non-Autonomous Semi-Linear Caching for Diffusion and Flow Transformers**|Ting Gao Team|[2612.50343](http://arxiv.org/abs/2612.50343)|null|
+|**2026-12-31**|**Generative Energy-Based Models via Attractor Modeling**|Yilun Du Team|[2612.50291](http://arxiv.org/abs/2612.50291)|null|
+|**2026-12-31**|**TwinRecon: Unposed Generative Reconstruction via Coupled Shape-Pointmap Diffusion**|Xiaoguang Han Team|[2612.50274](http://arxiv.org/abs/2612.50274)|null|
+|**2026-12-31**|**KalmanAgent: Prediction and Update for Autonomous Dynamic Robotic Manipulation**|Weibang Bai Team|[2612.50234](http://arxiv.org/abs/2612.50234)|null|
+|**2026-12-31**|**GeoTempo: Causal Equivariant Autoregressive Flows for Geometric Dynamics**|Xin Xu Team|[2612.50112](http://arxiv.org/abs/2612.50112)|**[link](https://github.com/SII-chenlz/GeoTempo)**|
+|**2026-12-31**|**DexTactile-Harness: Visuotactile In-Context Learning for Dexterous Manipulation**|Yongchun Fang Team|[2612.50100](http://arxiv.org/abs/2612.50100)|null|
+|**2026-12-31**|**ConCap: Constraint- and Capability-Aware Brain-Cerebellum Collaboration for Robotic Manipulation**|Zhijun Li Team|[2612.50045](http://arxiv.org/abs/2612.50045)|null|
+|**2026-12-31**|**STGSD: Street Gaussians with DIFIX for High-Quality Novel View Synthesis**|Yongxin Ge Team|[2612.50024](http://arxiv.org/abs/2612.50024)|null|
+|**2026-12-31**|**MemoWrist: Spatial Memory for Real-Time Robot Manipulation with a Single Wrist Camera**|GimHee Lee Team|[2612.49995](http://arxiv.org/abs/2612.49995)|null|
+|**2026-12-31**|**Remember What Matters: On-Demand Memory for Long-Horizon Robotic Manipulation**|Jiangye Hao Team|[2612.49986](http://arxiv.org/abs/2612.49986)|null|
+|**2026-12-31**|**ConsCa: Context-Aware Scale Estimation for Long-Horizon Monocular 3D Reconstruction**|Siwei Ma Team|[2612.49943](http://arxiv.org/abs/2612.49943)|null|
 |**2026-12-30**|**Weight-Space 3D Object Localization on Real-World NeRFs**|Olaf Hellwich Team|[2612.49149](http://arxiv.org/abs/2612.49149)|null|
 |**2026-12-30**|**GraphSim: A Library for GNN-based Rigid-Body Physics Prediction**|Martin Atzmueller Team|[2612.49119](http://arxiv.org/abs/2612.49119)|null|
 |**2026-12-30**|**A Unified 3D Generation Model for the Agent Era**|Jiaolong Yang Team|[2612.49085](http://arxiv.org/abs/2612.49085)|null|
@@ -1361,12 +1381,14 @@
 |**2026-09-17**|**LYRIC: Language-Driven Physics-Based Character Control for Contact-Rich Whole-Body Object Interaction**|Huaizu Jiang Team|[2609.19688](http://arxiv.org/abs/2609.19688)|null|
 |**2026-09-17**|**Towards High-DoF Dexterous Manipulation through VLA Post-Training**|Yide Liu Team|[2609.19666](http://arxiv.org/abs/2609.19666)|null|
 
-<p align=right>(<a href=#updated-on-20270101>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20270102>back to top</a>)</p>
 
 ## Dexterous
 
 |Publish Date|Title|Authors|arXiv|Code|
 |---|---|---|---|---|
+|**2026-12-31**|**DUO: Doubling Dexterity with Double the DoFs**|Haoru Xue Team|[2612.50302](http://arxiv.org/abs/2612.50302)|null|
+|**2026-12-30**|**OpenLAM: A Latent Action Foundation Model for World Modeling and Robot Control**|Gang Pan Team|[2612.49308](http://arxiv.org/abs/2612.49308)|null|
 |**2026-12-30**|**ICLDuo: Dual-System Robotic In-Context Learning via Human-to-Robot Video Translation**|Si Liu Team|[2612.48670](http://arxiv.org/abs/2612.48670)|null|
 |**2026-12-30**|**WeaveWAM: Weaving Public Human and Robotic Data into a Causal World Action Model**|Yangguang Li Team|[2612.48085](http://arxiv.org/abs/2612.48085)|null|
 |**2026-12-29**|**Energy-based modelling of a coupled tendon-driven robot finger with locking friction: identification from built-in sensors and prediction of contact behaviour on the Shadow Dexterous Hand**|Shahpour Alirezaee Team|[2612.46347](http://arxiv.org/abs/2612.46347)|null|
@@ -1374,10 +1396,10 @@
 |**2026-12-29**|**LongcheerVLA-1: Gaze-Regularized Cross-Tower Conditioning for Vision-Language-Action Pretraining**|Lihui Cheng Team|[2612.45830](http://arxiv.org/abs/2612.45830)|null|
 |**2026-12-30**|**HERON-E0: Scaling Unified Skill Learning for Humanoid Loco-Manipulation**|Chen Yu Team|[2612.44790](http://arxiv.org/abs/2612.44790)|null|
 |**2026-12-30**|**Mochi 2: Scaling Next-Frame Prediction for Generalist Robot Intelligence**| Genmo Team Team|[2612.44398](http://arxiv.org/abs/2612.44398)|null|
-|**2026-12-28**|**Unifying Fingertip Motion and Joint Posture for Dexterous Hand Retargeting**|Sungjoon Choi Team|[2612.44305](http://arxiv.org/abs/2612.44305)|null|
+|**2026-12-31**|**Unifying Fingertip Motion and Joint Posture for Dexterous Hand Retargeting**|Sungjoon Choi Team|[2612.44305](http://arxiv.org/abs/2612.44305)|null|
 |**2026-12-26**|**Bringing $π_{0.5}$ to 60 Hz: Real-Time Inference for Dynamic Dexterous Manipulation**|Yide Liu Team|[2612.42549](http://arxiv.org/abs/2612.42549)|null|
 |**2026-12-24**|**DexTrust: Learning Dexterous Manipulation from Noisy Hand-Object Estimates in Monocular Videos**|Yuan Liu Team|[2612.40788](http://arxiv.org/abs/2612.40788)|null|
-|**2026-12-24**|**A 28nm Tactile-to-Control Processor Enabling 4.6-ms, 1.4-mJ/Loop Agile Reaction for Scalable Dexterous-Hand Sensing**|Hongyang Jia Team|[2612.40755](http://arxiv.org/abs/2612.40755)|null|
+|**2026-12-31**|**A 28nm Tactile-to-Control Processor Enabling 4.6-ms, 1.4-mJ/Loop Agile Reaction for Scalable Dexterous-Hand Sensing**|Hongyang Jia Team|[2612.40755](http://arxiv.org/abs/2612.40755)|null|
 |**2026-12-24**|**RoboHEARD: An Audio-Visual Dataset for Multi-Speaker Speech Recognition in Real-World Human-Robot Interaction**|Ming Li Team|[2612.40614](http://arxiv.org/abs/2612.40614)|null|
 |**2026-12-24**|**WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World?**|Yue Wang Team|[2612.40532](http://arxiv.org/abs/2612.40532)|null|
 |**2026-12-24**|**Semi-Supervised Inverse Dynamics Models: Labeling Human Videos with Robot Actions**|Kimin Lee Team|[2612.40520](http://arxiv.org/abs/2612.40520)|null|
@@ -1686,5 +1708,5 @@
 |**2026-09-14**|**WLA $^3$ : World Latent Action Modeling for Semantics, Dynamics, and Kinematics**|Jiawei Li Team|[2609.15870](http://arxiv.org/abs/2609.15870)|null|
 |**2026-09-14**|**Bench2Dex: Benchmarking Visuo-Tactile Bimanual Dexterous Manipulation Across Dexterous Hands**|Junchi Yan Team|[2609.15726](http://arxiv.org/abs/2609.15726)|null|
 
-<p align=right>(<a href=#updated-on-20270101>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20270102>back to top</a>)</p>
 
